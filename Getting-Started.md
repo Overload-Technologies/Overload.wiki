@@ -1,8 +1,6 @@
 In this page, we will see how to install Overload, create a new project, understand the editor and create our very first scene.
 
 # 1. Getting Overload
-The first thing to do is obviously getting Overload. There are two alternatives:
-
 ### 1.1. From Sources
 Compiling Overload sources requires using Visual Studio 2019.
 You'll need to clone the repository and open the .sln file located in `Sources\Overload\Overload.sln`. Building the sources should be pretty fast forward, make sure you do not re-target the project to another MSVC version. Try to stick with the v142 platform toolset. Build all projects and if not already, define `OvEditor` as your startup project.

@@ -1,5 +1,5 @@
 # 0. Table of contents
-- [1. Creating a scene](#1-Create-a-scene)
+- [1. Creating a scene](#1-Creating-a-scene)
 - [2. Setuping your project](#2-Setuping-your-project)
 - [3. Building](#3-Building)
 - [4. Profiling](#4-Profiling)

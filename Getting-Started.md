@@ -2,8 +2,33 @@ In this page, we will see how to get Overload, create a new project, and create 
 
 # 0. Table of contents
 
-- <a href="# 1. Glossary">1. Glossary</a>
-- <a href="# 2. Getting Overload">1. Getting Overload</a>
+- [1. Glossary](#1-Glossary)
+- [2. Getting Overload](#2-Getting-Overload)
+    - [2.1. From Sources](#21-From-Sources)
+    - [2.2. From Release](#21-From-Release)
+- [3. Project Hub](#3-Project-Hub)
+- [4. Editor Layout](#4-Editor-Layout)
+    - [4.1. Scene View](#41-Scene-View)
+    - [4.2. Game View](#42-Game-View)
+    - [4.3. Toolbar](#43-Toolbar)
+    - [4.4. Asset Browser](#44-Asset-Browser)
+    - [4.5. Hierarchy](#45-Hierarchy)
+    - [4.6. Inspector](#46-Inspector)
+    - [4.7. Console](#47-Console)
+    - [4.8. Profiler](#48-Profiler)
+    - [4.9. Hardware Info](#49-Hardware-Info)
+    - [4.10. Asset View](#410-Asset-View)
+    - [4.11. Help](#411-Help)
+    - [4.12. Project Settings](#412-Project-Settings)
+    - [4.13. Material Editor](#413-Material-Editor)
+    - [4.14. Asset Metadata Editor](#414-Asset-Metadata-Editor)
+- [5. Creating our very first scene!](#5-creating-our-very-first-scene)
+    - [5.1. Creating an empty scene](#51-creating-an-empty-scene)
+    - [5.2. Creating actors](#52-creating-actors)
+    - [5.3. Creating a material](#53-creating-a-material)
+    - [5.4. Applying a material](#54-applying-a-material)
+    - [5.5. Scripting](#55-scripting)
+    - [5.6. Playing your game!](#56-playing-your-game)
 
 # 1. Glossary
 Here are some terms that you'll encounter while using or reading about Overload.

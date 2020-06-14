@@ -1,4 +1,4 @@
-In this page, we will see how to install Overload, create a new project, understand the editor and create our very first scene.
+In this page, we will see how to get Overload, create a new project, and create our very first scene.
 
 # 1. Glossary
 Here are some terms that you'll encounter while using or reading about Overload.

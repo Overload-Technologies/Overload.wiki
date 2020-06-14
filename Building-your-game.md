@@ -1,9 +1,16 @@
+# 0. Table of contents
+- [1. Creating a scene](#1-Create-a-scene)
+- [2. Setuping your project](#2-Setuping-your-project)
+- [3. Building](#3-Building)
+- [4. Profiling](#4-Profiling)
+- [5. Releasing](#5-Releasing)
+
 # 1. Creating a scene
 The first step to build your game is to create a scene. If you haven't followed the [Getting Started](https://github.com/adriengivry/Overload/wiki/Getting-Started) guide, we encourage you to do so.
 
 For next steps, we will use the scene created in the [Getting Started](https://github.com/adriengivry/Overload/wiki/Getting-Started) guide.
 
-# 2. Setup your project
+# 2. Setuping your project
 Before trying to build your project, you should configure it to your needs. For this, let's open the `Project Settings` window. 
 
 ![image](https://user-images.githubusercontent.com/33324216/84598984-a9e74c00-ae3c-11ea-9f08-ac61dd4191ed.png)
@@ -32,7 +39,7 @@ The other setting we will change here is the "Start Scene". We will simply have 
 
 Click apply, and voilà, you should be good to go for your first build.
 
-# 3. Building your game
+# 3. Building
 Let's now heads to the menu bar, and click onto "Build".
 There are multiple options here.
 
@@ -51,14 +58,14 @@ If the build failed (Watch the console for logs), make sure:
 
 If the build worked, heads to the next section!
 
-# 4. Profiling your build
+# 4. Profiling
 If you've followed the guide, you should have your game in a standalone executable, in debug mode. You should see something similar to:
 
 ![GameBuild](https://user-images.githubusercontent.com/33324216/84599679-d5b90080-ae41-11ea-9ffb-b6a33fe1cd4c.gif)
 
 As you can see, building a game in development mode will automatically displays the profiler. The profiler is a useful tool to identify bottlenecks in your game. In my case, `[Post-Update]` is taking most of frame time, which is ok because the game is setup to use vertical synchronisation (vsync) which limits your game framerate to your monitor refresh rate. You can toggle the overlay by pressing `F12`.
 
-# 5. Releasing your build
+# 5. Releasing
 Let's now try a release build for our game. Simply uncheck the "Development build" option and click "Apply". As mentionned before, if you are using Overload from sources, makes sure `OvGame` is compiled in `Release` mode for this "Non-Development build".
 
 ![image](https://user-images.githubusercontent.com/33324216/84599779-9c34c500-ae42-11ea-9f96-a0de4b6fc66d.png)

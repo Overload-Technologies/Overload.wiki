@@ -1,5 +1,7 @@
+In this page, we will see how to install Overload, create a new project, understand the editor and create our very first scene.
+
 # 1. Getting Overload
-The first thing to do is oviously getting Overload. There are two alternatives: building Overload from sources.
+The first thing to do is obviously getting Overload. There are two alternatives:
 
 ### 1.1. From Sources
 Compiling Overload sources requires using Visual Studio 2019.
@@ -13,13 +15,15 @@ Here are some terms that you'll encounter while using or reading about Overload.
 
 |Term|Definition|
 |----|----------|
-|Window|As the Overload editor is fully modulable, it is possible to undock or move around parts of the editor. We will call these parts Window|
+|Window|As the Overload editor is fully modulable, it is possible to undock or move around parts of the editor. We will call these parts windows|
+|Menu Bar|Top bar of your main window, containing menus such as `File`, `Build`, `Window`...|
 |Actor|Any entity with components in Overload is called an actor. Actors are part of a scene|
-|Scene|A scene in Overload is a collection of actors. It can be serialized to XML format to be loaded another time by the editor or the game|
-|Mesh|A mesh is a set of vertices and indices. You can't manipulate meshes directly from the editor|
-|Model|Models are collections of meshes. Each model can be composed of multiple meshes. They directly represent a model file (fbx, obj...). They can be spawned into a scene|
-|Material|Materials in Overload are assets that associate a shader with a set of settings. They define how the shader should be used for a particular effect|
-|Asset Metadata|Some assets can carry metadata. This metadata is a set of settings that will influence the way this asset should be loaded|
+|Scene|Collection of actors. It can be serialized to XML format to be loaded another time by the editor or the game|
+|Mesh|Set of vertices and indices. You can't manipulate meshes directly from the editor|
+|Model|Collection of meshes. Each model can be composed of multiple meshes. They directly represent a model file (fbx, obj...). They can be spawned into a scene|
+|Material|AAsset that associate a shader with a set of settings, defining the visual look of any object using it|
+|Asset Metadata|Set of settings that will influence the way an asset should be loaded|
+|Gizmo|Set of 3D arrows that are draggable, used to manipulate an actor in the Scene View|
 
 # 3. Project Hub
 The first window you'll see when launching Overload is the Project Hub. Basically, the Project Hub is a place where you can create new projects or open a new project. Projects that has already been opened will get displayed in a list.
@@ -59,6 +63,9 @@ You can freely move in this view using these controls:
 | Move to selection (From Front) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Page_Up.png" width="50"> |
 | Move to selection (From Back) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Page_Down.png" width="50"> |
 | Delete selection | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Del.png" width="50"> |
+| Switch to translation gizmo | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_W.png" width="50"> |
+| Switch to rotation gizmo | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_E.png" width="50"> |
+| Switch to scaling Gizmo | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_R.png" width="50"> |
 
 ### 4.2. Game View
 The Game View, like the Scene View, reflects what is happening in your scene, but only from a fixed camera, which correspond to your game main camera. The editor will automatically focus the Game View when playing the scene
@@ -70,7 +77,7 @@ A simple window providing some controls onto your scene. It allows you to play, 
 You'll find there your project file hierarchy. Any file in your project should be placed into `Assets` or `Scripts`. You can create/move/delete files there. Plenty actions are available for each different file type (Accessible by right-clicking onto a file). A lot of editor fields and windows can take an asset as input (Texture, Scene, Shader...), the Asset Browser allows you to drag and drop these assets.
 
 ### 4.5. Hierarchy
-The Hierarchy window shows the current scene hierarchy with relations between actors. You can select/rename/delete/move/create actors in this view.
+The Hierarchy window shows the current scene hierarchy with relations between actors. You can select/delete/move/create actors in this view.
 
 ### 4.6. Inspector
 In the Inspector, you'll be able to view and edit the currently selected actor. Adding, tweaking and removing components, changing actor settings (Name, tag, activation state...).
@@ -98,3 +105,92 @@ The Material Editor is a window in which you'll be able to edit your materials. 
 
 ### 4.14. Asset Metadata Editor
 This window let you edit the metadata attached to an asset. In order to edit the metadata of an asset, you should right click onto this asset, and select `Edit metadata` (This option won't be shown if the selected asset cannot carry metadata).
+
+# 5. Creating our very first scene!
+Now that the editor has no more secret for you, let's use what we learnt and create our very first game scene!
+
+### 5.1. Creating an empty
+As you can see, when launching the editor, a default scene is shown. At any time, you can get back to this empty scene by clicking onto `File -> New Scene`
+
+![image](https://user-images.githubusercontent.com/33324216/84580498-7d342580-ada5-11ea-9d28-8c6f786dfa89.png)
+
+This scene is composed of 3 actors : 2 lights (Ambient and directional), and a camera.
+
+Having a camera in a scene is essential for the game to show something onto the screen. Without any camera, your game will just show a black screen. If you want to test the "no camera effect", you can click onto the "Main Camera" (From the hierarchy or the Scene View), and then click onto the Game View window. By clicking the "Active" checkbox in the Inspector window, you should see the Game View going from blue (Default camera background color), to black (No camera is rendering the scene). Leave the "Main Camera" active for next steps.
+
+We will start to build our scene from this base scene. You can go to the menu bar: `File -> Save Scene` and select a location within your project "Assets" folder.
+Once the scene has been saved, you should see a log in the console saying that your scene has successfully been saved.
+
+### 5.2. Creating actors
+This scene looks pretty empty, let's try to populate it with some actors!
+
+In order to add an actor to the scene, go to the menu bar and click onto: `Actors -> Primitives -> Cube`.
+
+![image](https://user-images.githubusercontent.com/33324216/84583155-8fbd5780-adc3-11ea-9222-f96fff826c12.png)
+
+You should now see a cube in your scene.
+
+![image](https://user-images.githubusercontent.com/33324216/84583124-1de50e00-adc3-11ea-9647-9941074aa070.png)
+
+You can now give a unique name to your new actor by editing "Name" in the Inspector window.
+
+![image](https://user-images.githubusercontent.com/33324216/84583142-70bec580-adc3-11ea-9550-e0de52d839bb.png)
+
+Let's now try to duplicate this actor. Right click onto your actor in the Hierarchy and select `Duplicate`.
+
+![image](https://user-images.githubusercontent.com/33324216/84583204-41f51f00-adc4-11ea-9b25-839e675bd60c.png)
+
+The duplicated actor should get automatically selected and ready to edit. Try to move it in the Scene View using the translation gizmo.
+
+![image](https://user-images.githubusercontent.com/33324216/84583245-74068100-adc4-11ea-9336-8ae5b4fc270b.png)
+
+
+### 5.3. Creating a material
+Well, having two cubes is fine, but it would be better if we could differentiate them visually. Let's add a color to our first cube!
+
+For that, you'll first need to create a material. In order to achieve this, right click onto your `Assets` folder in the Asset Browser, and click onto `Create -> Material -> Standard`. A text field should appear, this is where you can name your material. Enter a name for your new material and hit enter.
+
+![image](https://user-images.githubusercontent.com/33324216/84583337-72898880-adc5-11ea-8033-4b277de6ddd2.png)
+
+What we just did here is that we've create a material using the `Standard` shader which is an engine shader. With Overload, you can create your very own shaders and create `Empty` materials that you'll configure for your custom shader using the Material Editor. But for now, we will stick with the `Standard` material preset.
+
+The `Assets` folder should automatically expand itself and the Asset Preview window should now be opened.
+
+![image](https://user-images.githubusercontent.com/33324216/84583362-00657380-adc6-11ea-8b2e-58b74755ac7a.png)
+
+As you can see in the Material Editor window, we are using the Shader `:Shaders\Standard.glsl`. The `:` character prefix tells us that the asset is located under the `Engine` folder. You can freely navigate this folder in the Asset Browser but you shouldn't modify its content.
+
+Let's modify our material. To do so, expand the `Shader Settings` header. We won't need to tweak any `Material Settings` here as they are more "advanced stuff".
+
+The `Shader Settings` directly mirror the parameters of a shader. When you'll create your own shaders, you'll be able to see in this section every parameters of your custom shaders.
+
+Let's scroll down to the "Diffuse" parameter and switch its display mode to "RGBA".
+
+![image](https://user-images.githubusercontent.com/33324216/84583500-fb54f400-adc6-11ea-932d-bfe895a8ec99.png)
+
+The diffuse color of an object is basically it's main color. You can now click onto the white square and choose a color for this material.
+
+![image](https://user-images.githubusercontent.com/33324216/84583517-28a1a200-adc7-11ea-9ab2-e06291ad32df.png)
+
+You should be able to see your changes in real-time in the Asset View window.
+
+Leave the color selection view by clicking anywhere outside of it, scroll to the top of the Material Editor and click onto "Save to file". This will save your changes to your asset. This is a very important step in order to keep your material asset up-to-date. If you forget this step, your material file will remain unchanged, and the color change won't get reloaded the next time you'll start the editor.
+
+### 5.4. Applying a material
+Great, it's now time to apply this new material to one of your cubes.
+
+Select the cube onto which you want to apply your new material. Make the Inspector window visible and expand the Material Renderer header.
+
+![image](https://user-images.githubusercontent.com/33324216/84583619-520efd80-adc8-11ea-8d60-e2ff63d37a19.png)
+
+In this section you should see "lambert1", which is the name of the material slot stored into the model file attached to this cube model. As you can see, it is currently using the `:Material\Default.ovmat` which is an engine material.
+
+In order to apply your material to this actor, you'll have to drag and drop your new material from the asset browser to the "lambert1" field.
+
+![image](https://user-images.githubusercontent.com/33324216/84583679-217b9380-adc9-11ea-82a9-ddbf64ad66d6.png)
+
+Once done, you should be able to see the material you chose in the Material Editor onto your cube.
+
+![image](https://user-images.githubusercontent.com/33324216/84583686-35bf9080-adc9-11ea-9012-83e84b453d0f.png)
+
+

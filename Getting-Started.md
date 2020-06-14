@@ -41,7 +41,7 @@ You can freely move in this view using these controls:
 | Action | Input |
 | ------ | ----- |
 | Rotate the camera | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> |
-| Zoom in/out | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Scrol.png" width="50"> |
+| Zoom in/out | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Scroll.png" width="50"> |
 | Move camera Forward | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_W.png" width="50"> |
 | Move camera Backward | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_S.png" width="50"> |
 | Move camera Left | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_A.png" width="50"> |

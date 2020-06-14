@@ -109,7 +109,7 @@ This window let you edit the metadata attached to an asset. In order to edit the
 # 5. Creating our very first scene!
 Now that the editor has no more secret for you, let's use what we learnt and create our very first game scene!
 
-### 5.1. Creating an empty
+### 5.1. Creating an empty scene
 As you can see, when launching the editor, a default scene is shown. At any time, you can get back to this empty scene by clicking onto `File -> New Scene`
 
 ![image](https://user-images.githubusercontent.com/33324216/84580498-7d342580-ada5-11ea-9d28-8c6f786dfa89.png)

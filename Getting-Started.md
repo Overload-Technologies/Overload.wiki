@@ -193,4 +193,80 @@ Once done, you should be able to see the material you chose in the Material Edit
 
 ![image](https://user-images.githubusercontent.com/33324216/84583686-35bf9080-adc9-11ea-9012-83e84b453d0f.png)
 
+### 5.5. Scripting
+The last thing this starter guide will explain is the scripting system. A game is nothing without gameplay logic, the scripting system is an interface between you, the game developper, and the engine core.
+
+So, for this last part, we will make our colored cube moving up and down!
+
+The engine is using Lua as a scripting language. Lua itself is just a way for your to communicate with the engine.
+
+Let's start by creating our script. Right click onto the `Scripts` folder in the Asset Browser window, click onto "New script...", enter a name and click enter.
+
+![image](https://user-images.githubusercontent.com/33324216/84583873-09594380-adcc-11ea-9bb5-d84db9af5204.png)
+
+Currently, there is a restriction in the engine that prevent us from having a complex script folder tree, thus, all your scripts should directly be placed under the `Scripts` folder.
+
+Now that you script is created, you can try to open it.
+
+![image](https://user-images.githubusercontent.com/33324216/84583894-766cd900-adcc-11ea-888a-7d6fd6c679c4.png)
+
+If you have never set a default editor for .lua files, you'll be prompt to choose an editor to open your script. I personally use Visual Studio Code but any editor (Even notepad 😄) will work here.
+
+After opening your script, you should have something similar to:
+
+```
+local MoveUpDown =
+{
+}
+
+function MoveUpDown:OnStart()
+end
+
+function MoveUpDown:OnUpdate(deltaTime)
+end
+
+return MoveUpDown
+```
+
+The `local MoveUpDown = {...}` should contains any variable that your script wants to share between functions.
+
+The `MoveUpDown:OnStart()` function is called once the scene your script (AKA behaviour) is in is loaded, and the `MoveUpDown:OnUpdate(deltaTime)` is called every frame. There are multiple engine functions that you can use in your scripts to create complex gameplay logic, we won't explain them here. Please, check our lua scripting reference for more information.
+
+I won't go into detail, but this script is basically updating the owner (Actor onto which this script is attached) Y position to follow the sinus function.
+
+```
+local MoveUpDown =
+{
+    elapsed = 0
+}
+
+function MoveUpDown:OnStart()
+end
+
+function MoveUpDown:OnUpdate(deltaTime)
+    self.elapsed = self.elapsed + deltaTime
+    self.owner:GetTransform():SetPosition(Vector3.new(0, math.sin(self.elapsed), 0))
+
+end
+
+return MoveUpDown
+```
+
+Now that our script is done, we can attach it to an actor in our scene. Go back to Overload, select the actor you want this behaviour to apply on, and drag and drop your script onto the field in front of the "Add Script" button and press the button.
+
+![image](https://user-images.githubusercontent.com/33324216/84584197-3eb36080-adcf-11ea-9a2b-7d7e9003fed3.png)
+
+If you scroll to the bottom of the inspector, you should see your script in the component list
+
+![image](https://user-images.githubusercontent.com/33324216/84584227-905beb00-adcf-11ea-9ab2-2cd19b17ed4c.png)
+
+If an error has been found in your script, and error message will be logged into the console.
+
+### 5.6. Playing your game!
+Now that your scene is complete, save it (CTRL + S or `File -> Save Scene`). You can now hit the play button and admire your very first game made with Overload!
+
+![GamePlaying](https://user-images.githubusercontent.com/33324216/84584271-2a239800-add0-11ea-8f63-d29a07326741.gif)
+
+
+
 

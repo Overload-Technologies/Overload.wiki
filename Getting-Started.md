@@ -1,14 +1,6 @@
 In this page, we will see how to install Overload, create a new project, understand the editor and create our very first scene.
 
-# 1. Getting Overload
-### 1.1. From Sources
-Compiling Overload sources requires using Visual Studio 2019.
-You'll need to clone the repository and open the .sln file located in `Sources\Overload\Overload.sln`. Building the sources should be pretty fast forward, make sure you do not re-target the project to another MSVC version. Try to stick with the v142 platform toolset. Build all projects and if not already, define `OvEditor` as your startup project.
-
-### 1.2. From a Release build
-You can download a release by checking the [releases list](https://github.com/adriengivry/Overload/releases).
-
-# 2. Glossary
+# 1. Glossary
 Here are some terms that you'll encounter while using or reading about Overload.
 
 |Term|Definition|
@@ -22,6 +14,14 @@ Here are some terms that you'll encounter while using or reading about Overload.
 |Material|AAsset that associate a shader with a set of settings, defining the visual look of any object using it|
 |Asset Metadata|Set of settings that will influence the way an asset should be loaded|
 |Gizmo|Set of 3D arrows that are draggable, used to manipulate an actor in the Scene View|
+
+# 2. Getting Overload
+### 2.1. From Sources
+Compiling Overload sources requires using Visual Studio 2019.
+You'll need to clone the repository and open the .sln file located in `Sources\Overload\Overload.sln`. Building the sources should be pretty fast forward, make sure you do not re-target the project to another MSVC version. Try to stick with the v142 platform toolset. Build all projects and if not already, define `OvEditor` as your startup project.
+
+### 2.2. From a Release build
+You can download a release by checking the [releases list](https://github.com/adriengivry/Overload/releases).
 
 # 3. Project Hub
 The first window you'll see when launching Overload is the Project Hub. Basically, the Project Hub is a place where you can create new projects or open a new project. Projects that has already been opened will get displayed in a list.

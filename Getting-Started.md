@@ -18,6 +18,8 @@ Here are some terms that you'll encounter while using or reading about Overload.
 |Scene|A scene in Overload is a collection of actors. It can be serialized to XML format to be loaded another time by the editor or the game|
 |Mesh|A mesh is a set of vertices and indices. You can't manipulate meshes directly from the editor|
 |Model|Models are collections of meshes. Each model can be composed of multiple meshes. They directly represent a model file (fbx, obj...). They can be spawned into a scene|
+|Material|Materials in Overload are assets that associate a shader with a set of settings. They define how the shader should be used for a particular effect|
+|Asset Metadata|Some assets can carry metadata. This metadata is a set of settings that will influence the way this asset should be loaded|
 
 # 3. Project Hub
 The first window you'll see when launching Overload is the Project Hub. Basically, the Project Hub is a place where you can create new projects or open a new project. Projects that has already been opened will get displayed in a list.
@@ -31,7 +33,7 @@ Let's now take a look at the **editor**!
 When launching Overload for the first time, you should have an editor layout similar to this one:
 
 ![image](https://user-images.githubusercontent.com/33324216/84580498-7d342580-ada5-11ea-9d28-8c6f786dfa89.png)
-Actually, only a few editor windows will be opened when you'll launch the editor. You can open additional windows by clicking the `Window` menu in the top bar (AKA menu bar). For now, we will stick with Overload basic features and we won't need to open any other window.
+Actually, only a few editor windows will be opened when you'll launch the editor. You can open additional windows by clicking the `Window` menu in the top bar (AKA menu bar).
 
 Let's dive into those windows:
 ### 4.1. Scene View
@@ -78,3 +80,21 @@ As a way to communicate with you, the user, Overload is using logs. These logs (
 
 ### 4.8. Profiler
 The profiler will help you identifying bottlenecks in your games. It will show you timings of key modules of the engine, such as the physics system, the scripting system or the renderer.
+
+### 4.9. Hardware Info
+This window will show you some information about your hardware (CPU, GPU and RAM usage).
+
+### 4.10. Asset View
+The Asset View is useful to preview assets. You can drag and drop textures, models and materials to this view to preview them.
+
+### 4.11. Help
+Contains information about editor controls.
+
+### 4.12. Project Settings
+This window contains every settings related to the current project you are working on. You can setup various things there, such as Graphics API settings, physics settings, startup scene...
+
+### 4.13. Material Editor
+The Material Editor is a window in which you'll be able to edit your materials. From the attached shader to the parameters values, the visual appearance of your game is determined by how you configure your materials.
+
+### 4.14. Asset Metadata Editor
+This window let you edit the metadata attached to an asset. In order to edit the metadata of an asset, you should right click onto this asset, and select `Edit metadata` (This option won't be shown if the selected asset cannot carry metadata).

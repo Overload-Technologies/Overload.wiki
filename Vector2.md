@@ -1,15 +1,14 @@
 ### Description
 Enter usertype description here...
 
-- Inherits from: ``
 - C++ related class: `FVector2`
 - Lua usertype name: `Vector2`
 
 ### Variables
 |Name|Type|Description|
 |-|-|-|
-|x|||
-|y|||
+|x|`number`||
+|y|`number`||
 
 ### Constructors
 |Name|Input|Output|Description|

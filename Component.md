@@ -1,7 +1,6 @@
 ### Description
-Enter usertype description here...
+A component is a set of data and behaviours (Entity-Component without systems) that is interpreted by the engine (Or the user)
 
-- Inherits from: ``
 - C++ related class: `AComponent`
 - Lua usertype name: `Component`
 
@@ -14,7 +13,7 @@ _This usertype has no constructors_
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|GetOwner||||
+|GetOwner|`Component`:&nbsp;instance<br>|`Actor`|Returns the actor that owns this component|
 
 ### Operators
 _This usertype has no operators_

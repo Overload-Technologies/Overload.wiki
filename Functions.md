@@ -2,5 +2,5 @@
 - [Inputs](Inputs)
 - [Math](Math)
 - [Physics](Physics)
-- [Resources](Functions/Resources)
-- [Scenes](Functions/Scenes)
+- [Resources](Resources)
+- [Scenes](Scenes)

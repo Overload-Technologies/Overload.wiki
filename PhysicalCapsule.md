@@ -1,5 +1,5 @@
 ### Description
-Enter usertype description here...
+Represent a physical object with a capsule shape
 
 - Inherits from: `CPhysicalObject`
 - C++ related class: `CPhysicalCapsule`
@@ -11,15 +11,15 @@ _This usertype has no variables_
 ### Constructors
 |Name|Input|Output|Description|
 |-|-|-|-|
-|new||PhysicalCapsule||
+|new||`PhysicalCapsule`||
 
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|GetRadius||||
-|SetRadius||||
-|GetHeight||||
-|SetHeight||||
+|GetRadius|`PhysicalCapsule`:&nbsp;instance<br>|`number`|Returns the radius of the physical capsule|
+|SetRadius|`PhysicalCapsule`:&nbsp;instance<br>`number`:&nbsp;radius<br>||Sets the radius of the physical capsule|
+|GetHeight|`PhysicalCapsule`:&nbsp;instance<br>|`number`|Returns the height of the physical capsule|
+|SetHeight|`PhysicalCapsule`:&nbsp;instance<br>`number`:&nbsp;height<br>||Sets the height of the physical capsule|
 
 ### Operators
 _This usertype has no operators_

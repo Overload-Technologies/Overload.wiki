@@ -1,7 +1,6 @@
 ### Description
-Enter usertype description here...
+Set of actors
 
-- Inherits from: ``
 - C++ related class: `Scene`
 - Lua usertype name: `Scene`
 
@@ -14,11 +13,12 @@ _This usertype has no constructors_
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|FindActorByName||||
-|FindActorByTag||||
-|FindActorsByName||||
-|FindActorsByTag||||
-|CreateActor||||
+|FindActorByName|`Scene`:&nbsp;instance<br>`string`:&nbsp;name<br>|`Actor`|Returns the first actor identified by the given name, or nil on failure|
+|FindActorByTag|`Scene`:&nbsp;instance<br>`string`:&nbsp;tag<br>|`Actor`|Returns the first actor identified by the given tag, or nil on failure|
+|FindActorsByName|`Scene`:&nbsp;instance<br>`string`:&nbsp;name<br>|`Actor[]`|Returns actors identified by the given name, or nil on failure|
+|FindActorsByTag|`Scene`:&nbsp;instance<br>`string`:&nbsp;tag<br>|`Actor[]`|Returns actors identified by the given ID, or nil on failure|
+|CreateActor|`Scene`:&nbsp;instance<br>|`Actor`|Creates an actor|
+|CreateActor|`Scene`:&nbsp;instance<br>`string`:&nbsp;name<br>`string`:&nbsp;tag<br>|`Actor`|Creates an actor with a name and a tag|
 
 ### Operators
 _This usertype has no operators_

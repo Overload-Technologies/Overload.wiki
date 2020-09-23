@@ -1,5 +1,5 @@
 ### Description
-Enter usertype description here...
+A component that handle a material list, necessary for model rendering
 
 - Inherits from: `AComponent`
 - C++ related class: `CMaterialRenderer`
@@ -11,14 +11,14 @@ _This usertype has no variables_
 ### Constructors
 |Name|Input|Output|Description|
 |-|-|-|-|
-|new||MaterialRenderer||
+|new||`MaterialRenderer`|Default constructor|
 
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|SetMaterial||||
-|SetUserMatrixElement||||
-|GetUserMatrixElement||||
+|SetMaterial|`MaterialRenderer`:&nbsp;instance<br>`number`:&nbsp;index<br>`Material`:&nbsp;material<br>||Defines the material to use for the given index|
+|SetUserMatrixElement|`MaterialRenderer`:&nbsp;instance<br>`number`:&nbsp;row<br>`number`:&nbsp;column<br>`number`:&nbsp;value<br>||Defines an element of the user matrix|
+|GetUserMatrixElement|`MaterialRenderer`:&nbsp;instance<br>`number`:&nbsp;row<br>`number`:&nbsp;column<br>|`number`|Returns an element of the user matrix|
 
 ### Operators
 _This usertype has no operators_

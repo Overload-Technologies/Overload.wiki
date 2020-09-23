@@ -1,48 +1,47 @@
 ### Description
-Enter usertype description here...
+Mathematic representation of a 3D vector of floats
 
-- Inherits from: ``
 - C++ related class: `FVector3`
 - Lua usertype name: `Vector3`
 
 ### Variables
 |Name|Type|Description|
 |-|-|-|
-|x|||
-|y|||
-|z|||
+|x|`number`|X component of the Vector3|
+|y|`number`|Y component of the Vector3|
+|z|`number`|Z component of the Vector3|
 
 ### Constructors
 |Name|Input|Output|Description|
 |-|-|-|-|
-|new||Vector3||
-|new|number,number,number|Vector3||
+|new||`Vector3`|Create an instance of Vector3 with x, y and z equals to zero|
+|new|`number`:&nbsp;x<br>`number`:&nbsp;y<br>`number`:&nbsp;z<br>|`Vector3`|Create an instance of Vector3 with the given values|
 
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|One||||
-|Zero||||
-|Forward||||
-|Up||||
-|Right||||
-|Backward||||
-|Down||||
-|Left||||
-|Length||||
-|Dot||||
-|Cross||||
-|Normalize||||
-|Lerp||||
-|AngleBetween||||
-|Distance||||
+|One||`Vector3`|Returns a (1,1,1) Vector3|
+|Zero||`Vector3`|Returns a (0,0,0) Vector3|
+|Forward||`Vector3`|Returns a (0,0,1) Vector3|
+|Up||`Vector3`|Returns a (0,1,0) Vector3|
+|Right||`Vector3`|Returns a (1,0,0) Vector3|
+|Backward||`Vector3`|Returns a (0,0,-1) Vector3|
+|Down||`Vector3`|Returns a (0,-1,0) Vector3|
+|Left||`Vector3`|Returns a (-1,0,0) Vector3|
+|Length|`Vector3`:&nbsp;instance<br>|`number`|Returns the length of the given Vector3|
+|Dot|`Vector3`:&nbsp;a<br>`Vector3`:&nbsp;b<br>|`number`|Returns the dot product of the two given Vector3|
+|Cross|`Vector3`:&nbsp;a<br>`Vector3`:&nbsp;b<br>|`Vector3`|Returns the cross product of the two given Vector3|
+|Normalize|`Vector3`:&nbsp;instance<br>|`Vector3`|Returns the normalized version of the given Vector3|
+|Lerp|`Vector3`:&nbsp;a<br>`Vector3`:&nbsp;instance<br>`number`:&nbsp;t<br>|`Vector3`|Calculates the linear interpolation between two Vector3 using the given alpha|
+|AngleBetween|`Vector3`:&nbsp;a<br>`Vector3`:&nbsp;b<br>|`number`|Calculates the angle between two Vector3|
+|Distance|`Vector3`:&nbsp;a<br>`b`:&nbsp;instance<br>|`number`|Returns the distance between the given Vector3|
 
 ### Operators
 |Operation|Description|
 |-|-|
-|addition||
-|subtraction||
-|unary_minus||
-|multiplication||
-|division||
-|to_string||
+|`Vector3 + Vector3`|Adds two Vector3|
+|`Vector3 - Vector3`|Substracts two Vector3|
+|`-Vector3`|Multiplies x, y and z by -1|
+|`Vector3 * number`|Multiplies each components of a Vector3 by a number|
+|`Vector3 / Vector3`|Divides each components of a Vector3 by a number|
+|`to_string(Vector3)`|Converts a Vector3 to a string|

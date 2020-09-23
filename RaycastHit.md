@@ -1,21 +1,20 @@
 ### Description
-Enter usertype description here...
+Contains the result of a raycast query
 
-- Inherits from: ``
-- C++ related class: `PhysicsWrapper::RaycastHit`
+- C++ related class: `RaycastHit`
 - Lua usertype name: `RaycastHit`
 
 ### Variables
-_This usertype has no variables_
+|Name|Type|Description|
+|-|-|-|
+|FirstResultObject|`PhysicalObject`|First object traversed by the ray|
+|ResultObjects|`PhysicalObject[]`|Every objects traversed by the ray|
 
 ### Constructors
 _This usertype has no constructors_
 
 ### Functions
-|Name|Input|Output|Description|
-|-|-|-|-|
-|FirstResultObject||||
-|ResultObjects||||
+_This usertype has no functions_
 
 ### Operators
 _This usertype has no operators_

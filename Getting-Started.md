@@ -242,7 +242,7 @@ If you have never set a default editor for .lua files, you'll be prompt to choos
 
 After opening your script, you should have something similar to:
 
-```
+```lua
 local MoveUpDown =
 {
 }
@@ -262,7 +262,7 @@ The `MoveUpDown:OnStart()` function is called once the scene your script (AKA be
 
 I won't go into detail, but this script is basically updating the owner (Actor onto which this script is attached) Y position to follow the sinus function.
 
-```
+```lua
 local MoveUpDown =
 {
     elapsed = 0

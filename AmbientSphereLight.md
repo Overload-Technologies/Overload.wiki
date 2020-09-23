@@ -1,5 +1,5 @@
 ### Description
-Enter usertype description here...
+Represents an ambient light with a sphere shape
 
 - Inherits from: `CLight`
 - C++ related class: `CAmbientSphereLight`
@@ -11,13 +11,13 @@ _This usertype has no variables_
 ### Constructors
 |Name|Input|Output|Description|
 |-|-|-|-|
-|new||AmbientSphereLight||
+|new||`AmbientSphereLight`|Default Constructor|
 
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|GetRadius||||
-|SetRadius||||
+|GetRadius|`AmbientSphereLight`:&nbsp;instance<br>|`number`|Returns the radius of the sphere|
+|SetRadius|`AmbientSphereLight`:&nbsp;instance<br>`number`:&nbsp;radius<br>||Defines the radius of the sphere|
 
 ### Operators
 _This usertype has no operators_

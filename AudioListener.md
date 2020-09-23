@@ -1,5 +1,6 @@
 ### Description
-Enter usertype description here...
+Represents an audio listener. The distance between audio sources and audio listener will affect the sound
+attenuation of spatialized sounds
 
 - Inherits from: `AComponent`
 - C++ related class: `CAudioListener`
@@ -11,7 +12,7 @@ _This usertype has no variables_
 ### Constructors
 |Name|Input|Output|Description|
 |-|-|-|-|
-|new||AudioListener||
+|new||`AudioListener`|Default Constructor|
 
 ### Functions
 _This usertype has no functions_

@@ -1,9 +1,15 @@
 ### Description
 Base class for any light
 
-- Inherits from: `AComponent`
-- C++ related class: `CLight`
-- Lua usertype name: `Light`
+- C++ related class: [`OvCore::ECS::Components::CLight`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CLight.h)
+- Inherits from lua usertype: [`Component`](Component)
+- Inherited by lua usertypes:
+    - [`PointLight`](PointLight)
+    - [`SpotLight`](SpotLight)
+    - [`DirectionalLight`](DirectionalLight)
+    - [`AmbientBoxLight`](AmbientBoxLight)
+    - [`AmbientSphereLight`](AmbientSphereLight)
+
 
 ### Variables
 _This usertype has no variables_
@@ -11,7 +17,7 @@ _This usertype has no variables_
 ### Constructors
 |Name|Input|Output|Description|
 |-|-|-|-|
-|new||Light||
+|new||`Light`||
 
 ### Functions
 |Name|Input|Output|Description|

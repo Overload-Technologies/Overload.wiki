@@ -1,8 +1,7 @@
 ### Description
 Mathematic representation of a 4x4 Matrix of floats
 
-- C++ related class: `FMatrix4`
-- Lua usertype name: `Matrix4`
+- C++ related class: [`OvMaths::FMatrix4`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvMaths/include/OvMaths/FMatrix4.h)
 
 ### Variables
 _This usertype has no variables_
@@ -11,7 +10,7 @@ _This usertype has no variables_
 |Name|Input|Output|Description|
 |-|-|-|-|
 |new||`Matrix4`|Default constructor|
-|new|`number`:&nbsp;m00<br>`number`:&nbsp;m01<br>`number`:&nbsp;m02<br>`number`:&nbsp;m03<br>`number`:&nbsp;m10<br>`number`:&nbsp;m11<br>`number`:&nbsp;m12<br>`number`:&nbsp;m13<br>`number`:&nbsp;m20<br>`number`:&nbsp;m21<br>`number`:&nbsp;m22<br>`number`:&nbsp;m23<br>`number`:&nbsp;m30<br>`number`:&nbsp;m31<br>`number`:&nbsp;m32<br>`number`:&nbsp;m33<br>|Matrix4||
+|new|`number`:&nbsp;m00<br>`number`:&nbsp;m01<br>`number`:&nbsp;m02<br>`number`:&nbsp;m03<br>`number`:&nbsp;m10<br>`number`:&nbsp;m11<br>`number`:&nbsp;m12<br>`number`:&nbsp;m13<br>`number`:&nbsp;m20<br>`number`:&nbsp;m21<br>`number`:&nbsp;m22<br>`number`:&nbsp;m23<br>`number`:&nbsp;m30<br>`number`:&nbsp;m31<br>`number`:&nbsp;m32<br>`number`:&nbsp;m33<br>|`Matrix4`||
 
 ### Functions
 |Name|Input|Output|Description|
@@ -48,9 +47,9 @@ _This usertype has no variables_
 |`Matrix4 + Matrix4`|Adds two Matrix4|
 |`Matrix4 - number`|Substracts a Matrix4 and a number|
 |`Matrix4 - Matrix4`|Substracts two Matrix4|
-|`Matrix4 * number`|Multiplies each components of a Matrix4 by a number|
+|`Matrix4 * number`|Multiplies each component of a Matrix4 by a number|
 |`Matrix4 * Vector4`|Multiplies a Matrix4 by a Vector4|
 |`Matrix4 * Matrix4`|Multiplies two Matrix4|
-|`Matrix4 / number`|Divides each components of a Matrix4 by a number|
+|`Matrix4 / number`|Divides each component of a Matrix4 by a number|
 |`Matrix4 / Matrix4`|Divides two Matrix4|
 |`to_string(Matrix4)`|Converts a Matrix4 to a string|

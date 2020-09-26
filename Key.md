@@ -1,125 +1,135 @@
 ### Description
 Keyboard keys
 
-### Values
-- `UNKNOWN`
-- `SPACE`
-- `APOSTROPHE`
-- `COMMA`
-- `MINUS`
-- `PERIOD`
-- `SLASH`
-- `0`
-- `1`
-- `2`
-- `3`
-- `4`
-- `5`
-- `6`
-- `7`
-- `8`
-- `9`
-- `SEMICOLON`
-- `EQUAL`	
-- `A`
-- `B`
-- `C`
-- `D`
-- `E`
-- `F`
-- `G`
-- `H`
-- `I`
-- `J`
-- `K`
-- `L`
-- `M`
-- `N`
-- `O`
-- `P`
-- `Q`
-- `R`
-- `S`
-- `T`
-- `U`
-- `V`
-- `W`
-- `X`
-- `Y`
-- `Z`
-- `LEFT_BRACKET`
-- `BACKSLASH`
-- `RIGHT_BRACKET`
-- `GRAVE_ACCENT`
-- `WORLD_1`
-- `WORLD_2`
-- `ESCAPE`
-- `ENTER`
-- `TAB`
-- `BACKSPACE`
-- `INSERT`
-- `DELETE`
-- `RIGHT`
-- `LEFT`
-- `DOWN`
-- `UP`
-- `PAGE_UP`	
-- `PAGE_DOWN`
-- `HOME`
-- `END`	
-- `CAPS_LOCK`
-- `SCROLL_LOCK`
-- `NUM_LOCK`
-- `PRINT_SCREEN`
-- `PAUSE`
-- `F1`
-- `F2`
-- `F3`
-- `F4`
-- `F5`
-- `F6`
-- `F7`
-- `F8`
-- `F9`
-- `F10`
-- `F11`
-- `F12`
-- `F13`
-- `F14`
-- `F15`
-- `F16`
-- `F17`
-- `F18`
-- `F19`
-- `F20`
-- `F21`
-- `F22`
-- `F23`
-- `F24`
-- `F25`
-- `KP_0`
-- `KP_1`
-- `KP_2`
-- `KP_3`
-- `KP_4`
-- `KP_5`
-- `KP_6`
-- `KP_7`	
-- `KP_8`
-- `KP_9`
-- `KP_DECIMAL`
-- `KP_DIVIDE`
-- `KP_MULTIPLY`
-- `KP_SUBTRACT`
-- `KP_ADD`
-- `KP_ENTER`
-- `KP_EQUAL`
-- `LEFT_SHIFT`
-- `LEFT_CONTROL`
-- `LEFT_ALT`
-- `LEFT_SUPER`
-- `RIGHT_SHIFT`
-- `RIGHT_CONTROL`
-- `RIGHT_ALT`
-- `RIGHT_SUPER`
-- `MENU`
+- C++ related class: [`OvWindowing::Inputs::EKey`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvWindowing/include/OvWindowing/Inputs/EKey.h)
+
+### Variables
+|Name|Type|Description|
+|-|-|-|
+|UNKNOWN|`number`||
+|SPACE|`number`||
+|APOSTROPHE|`number`||
+|COMMA|`number`||
+|MINUS|`number`||
+|PERIOD|`number`||
+|SLASH|`number`||
+|0|`number`||
+|1|`number`||
+|2|`number`||
+|3|`number`||
+|4|`number`||
+|5|`number`||
+|6|`number`||
+|7|`number`||
+|8|`number`||
+|9|`number`||
+|SEMICOLON|`number`||
+|EQUAL|`number`||	
+|A|`number`||
+|B|`number`||
+|C|`number`||
+|D|`number`||
+|E|`number`||
+|F|`number`||
+|G|`number`||
+|H|`number`||
+|I|`number`||
+|J|`number`||
+|K|`number`||
+|L|`number`||
+|M|`number`||
+|N|`number`||
+|O|`number`||
+|P|`number`||
+|Q|`number`||
+|R|`number`||
+|S|`number`||
+|T|`number`||
+|U|`number`||
+|V|`number`||
+|W|`number`||
+|X|`number`||
+|Y|`number`||
+|Z|`number`||
+|LEFT_BRACKET|`number`||
+|BACKSLASH|`number`||
+|RIGHT_BRACKET|`number`||
+|GRAVE_ACCENT|`number`||
+|WORLD_1|`number`||
+|WORLD_2|`number`||
+|ESCAPE|`number`||
+|ENTER|`number`||
+|TAB|`number`||
+|BACKSPACE|`number`||
+|INSERT|`number`||
+|DELETE|`number`||
+|RIGHT|`number`||
+|LEFT|`number`||
+|DOWN|`number`||
+|UP|`number`||
+|PAGE_UP|`number`||	
+|PAGE_DOWN|`number`||
+|HOME|`number`||
+|END|`number`||	
+|CAPS_LOCK|`number`||
+|SCROLL_LOCK|`number`||
+|NUM_LOCK|`number`||
+|PRINT_SCREEN|`number`||
+|PAUSE|`number`||
+|F1|`number`||
+|F2|`number`||
+|F3|`number`||
+|F4|`number`||
+|F5|`number`||
+|F6|`number`||
+|F7|`number`||
+|F8|`number`||
+|F9|`number`||
+|F10|`number`||
+|F11|`number`||
+|F12|`number`||
+|F13|`number`||
+|F14|`number`||
+|F15|`number`||
+|F16|`number`||
+|F17|`number`||
+|F18|`number`||
+|F19|`number`||
+|F20|`number`||
+|F21|`number`||
+|F22|`number`||
+|F23|`number`||
+|F24|`number`||
+|F25|`number`||
+|KP_0|`number`||
+|KP_1|`number`||
+|KP_2|`number`||
+|KP_3|`number`||
+|KP_4|`number`||
+|KP_5|`number`||
+|KP_6|`number`||
+|KP_7|`number`||	
+|KP_8|`number`||
+|KP_9|`number`||
+|KP_DECIMAL|`number`||
+|KP_DIVIDE|`number`||
+|KP_MULTIPLY|`number`||
+|KP_SUBTRACT|`number`||
+|KP_ADD|`number`||
+|KP_ENTER|`number`||
+|KP_EQUAL|`number`||
+|LEFT_SHIFT|`number`||
+|LEFT_CONTROL|`number`||
+|LEFT_ALT|`number`||
+|LEFT_SUPER|`number`||
+|RIGHT_SHIFT|`number`||
+|RIGHT_CONTROL|`number`||
+|RIGHT_ALT|`number`||
+|RIGHT_SUPER|`number`||
+|MENU|`number`||
+
+### Constructors
+_This usertype has no constructors_
+
+### Operators
+_This usertype has no operators_

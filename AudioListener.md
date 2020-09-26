@@ -2,9 +2,8 @@
 Represents an audio listener. The distance between audio sources and audio listener will affect the sound
 attenuation of spatialized sounds
 
-- Inherits from: `AComponent`
-- C++ related class: `CAudioListener`
-- Lua usertype name: `AudioListener`
+- C++ related class: [`OvCore::ECS::Components::CAudioListener`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CAudioListener.h)
+- Inherits from lua usertype: [`Component`](Component)
 
 ### Variables
 _This usertype has no variables_

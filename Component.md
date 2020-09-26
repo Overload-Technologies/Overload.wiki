@@ -1,8 +1,14 @@
 ### Description
 A component is a set of data and behaviours (Entity-Component without systems) that is interpreted by the engine (Or the user)
 
-- C++ related class: `AComponent`
-- Lua usertype name: `Component`
+- C++ related class: [`OvCore::ECS::Components::AComponent`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/AComponent.h)
+- Inherited by lua usertypes:
+    - [`Transform`](Transform)
+    - [`Camera`](Camera)
+    - [`ModelRenderer`](ModelRenderer)
+    - [`MaterialRenderer`](MaterialRenderer)
+    - [`Light`](Light)
+    - [`PhysicalObject`](PhysicalObject)
 
 ### Variables
 _This usertype has no variables_

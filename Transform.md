@@ -1,9 +1,8 @@
 ### Description
 Represents the 3D transformations applied to an actor
 
-- Inherits from: `AComponent`
-- C++ related class: `CTransform`
-- Lua usertype name: `Transform`
+- C++ related class: [`OvCore::ECS::Components::CTransform`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CTransform.h)
+- Inherits from lua usertype: [`Component`](Component)
 
 ### Variables
 _This usertype has no variables_

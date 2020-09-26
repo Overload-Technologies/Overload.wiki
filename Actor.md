@@ -2,8 +2,7 @@
 The Actor is the main class of the ECS, it corresponds to the entity and is
 composed of componenents and behaviours (scripts)
 
-- C++ related class: `Actor`
-- Lua usertype name: `Actor`
+- C++ related class: [`OvCore::ECS::Actor`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Actor.h)
 
 ### Variables
 _This usertype has no variables_

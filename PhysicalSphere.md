@@ -1,9 +1,8 @@
 ### Description
 Represent a physical object with a sphere shape
 
-- Inherits from: `CPhysicalObject`
-- C++ related class: `CPhysicalSphere`
-- Lua usertype name: `PhysicalSphere`
+- C++ related class: [`OvCore::ECS::Components::CPhysicalSphere`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CPhysicalSphere.h)
+- Inherits from lua usertype: [`PhysicalObject`](PhysicalObject)
 
 ### Variables
 _This usertype has no variables_

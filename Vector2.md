@@ -1,8 +1,7 @@
 ### Description
 Mathematic representation of a 2D vector of floats
 
-- C++ related class: `FVector2`
-- Lua usertype name: `Vector2`
+- C++ related class: [`OvMaths::FVector2`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvMaths/include/OvMaths/FVector2.h)
 
 ### Variables
 |Name|Type|Description|

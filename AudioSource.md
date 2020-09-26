@@ -1,9 +1,8 @@
 ### Description
 Represents an audio source. Its position in the world is important if the spatial sound settings is on
 
-- Inherits from: `AComponent`
-- C++ related class: `CAudioSource`
-- Lua usertype name: `AudioSource`
+- C++ related class: [`OvCore::ECS::Components::CAudioSource`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CAudioSource.h)
+- Inherits from lua usertype: [`Component`](Component)
 
 ### Variables
 _This usertype has no variables_

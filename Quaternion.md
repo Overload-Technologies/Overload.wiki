@@ -1,8 +1,7 @@
 ### Description
 Mathematic representation of a Quaternion with float precision
 
-- C++ related class: `FQuaternion`
-- Lua usertype name: `Quaternion`
+- C++ related class: [`OvMaths::FQuaternion`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvMaths/include/OvMaths/FQuaternion.h)
 
 ### Variables
 |Name|Type|Description|

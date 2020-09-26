@@ -1,9 +1,8 @@
 ### Description
 Represents an ambient light with a sphere shape
 
-- Inherits from: `CLight`
-- C++ related class: `CAmbientSphereLight`
-- Lua usertype name: `AmbientSphereLight`
+- C++ related class: [`OvCore::ECS::Components::CAmbientSphereLight`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CAmbientSphereLight.h)
+- Inherits from lua usertype: [`Light`](Light)
 
 ### Variables
 _This usertype has no variables_

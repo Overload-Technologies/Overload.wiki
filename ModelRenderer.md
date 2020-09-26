@@ -1,9 +1,8 @@
 ### Description
 A ModelRenderer is necessary in combination with a MaterialRenderer to render a model in the world
 
-- Inherits from: `AComponent`
-- C++ related class: `CModelRenderer`
-- Lua usertype name: `ModelRenderer`
+- C++ related class: [`OvCore::ECS::Components::CModelRenderer`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CModelRenderer.h)
+- Inherits from lua usertype: [`Component`](Component)
 
 ### Variables
 _This usertype has no variables_

@@ -1,8 +1,7 @@
 ### Description
 Mathematic representation of a 3x3 Matrix of floats
 
-- C++ related class: `FMatrix3`
-- Lua usertype name: `Matrix3`
+- C++ related class: [`OvMaths::FMatrix3`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvMaths/include/OvMaths/FMatrix3.h)
 
 ### Variables
 _This usertype has no variables_

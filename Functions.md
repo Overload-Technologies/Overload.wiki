@@ -1,6 +1,0 @@
-- [Debug](Debug)
-- [Inputs](Inputs)
-- [Math](Math)
-- [Physics](Physics)
-- [Resources](Resources)
-- [Scenes](Scenes)

@@ -1,9 +1,8 @@
 ### Description
 PhysicalObject with a box shape
 
-- Inherits from: `CPhysicalObject`
-- C++ related class: `CPhysicalBox`
-- Lua usertype name: `PhysicalBox`
+- C++ related class: [`OvCore::ECS::Components::CPhysicalBox`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CPhysicalBox.h)
+- Inherits from lua usertype: [`PhysicalObject`](PhysicalObject)
 
 ### Variables
 _This usertype has no variables_

@@ -1,9 +1,8 @@
 ### Description
 A component that handle a material list, necessary for model rendering
 
-- Inherits from: `AComponent`
-- C++ related class: `CMaterialRenderer`
-- Lua usertype name: `MaterialRenderer`
+- C++ related class: [`OvCore::ECS::Components::CMaterialRenderer`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CMaterialRenderer.h)
+- Inherits from lua usertype: [`Component`](Component)
 
 ### Variables
 _This usertype has no variables_

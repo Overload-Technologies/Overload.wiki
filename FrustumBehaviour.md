@@ -1,8 +1,18 @@
 ### Description
 Defines how the model renderer bounding sphere should be interpreted
 
-### Values
-- `DISABLED`
-- `CULL_MODEL`
-- `CULL_MESHES`
-- `CULL_CUSTOM`
+- C++ related class: [`OvCore::ECS::Components::CModelRenderer::EFrustumBehaviour`](https://github.com/adriengivry/Overload/blob/eca3eeecbcc81013c5d23eaed903813d7547ecb0/Sources/Overload/OvCore/include/OvCore/ECS/Components/CModelRenderer.h#L27)
+
+### Variables
+|Name|Type|Description|
+|-|-|-|
+|DISABLED|`number`||
+|CULL_MODEL|`number`||
+|CULL_MESHES|`number`||
+|CULL_CUSTOM|`number`||
+
+### Constructors
+_This usertype has no constructors_
+
+### Operators
+_This usertype has no operators_

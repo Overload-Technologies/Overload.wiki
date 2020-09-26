@@ -1,9 +1,9 @@
 ### Description
 Represent a physical object with a capsule shape
 
-- Inherits from: `CPhysicalObject`
-- C++ related class: `CPhysicalCapsule`
-- Lua usertype name: `PhysicalCapsule`
+- C++ related class: [`OvCore::ECS::Components::CPhysicalCapsule`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CPhysicalCapsule.h)
+- Inherits from lua usertype: [`PhysicalObject`](PhysicalObject)
+
 
 ### Variables
 _This usertype has no variables_

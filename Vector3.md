@@ -1,8 +1,7 @@
 ### Description
 Mathematic representation of a 3D vector of floats
 
-- C++ related class: `FVector3`
-- Lua usertype name: `Vector3`
+- C++ related class: [`OvMaths::FVector3`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvMaths/include/OvMaths/FVector3.h)
 
 ### Variables
 |Name|Type|Description|
@@ -41,7 +40,7 @@ Mathematic representation of a 3D vector of floats
 |-|-|
 |`Vector3 + Vector3`|Adds two Vector3|
 |`Vector3 - Vector3`|Substracts two Vector3|
-|`-Vector3`|Multiplies x, y and z by -1|
-|`Vector3 * number`|Multiplies each components of a Vector3 by a number|
-|`Vector3 / Vector3`|Divides each components of a Vector3 by a number|
+|`-Vector3`|Multiplies each components of a Vector3 by -1|
+|`Vector3 * number`|Multiplies each component of a Vector3 by a number|
+|`Vector3 / Vector3`|Divides each component of a Vector3 by a number|
 |`to_string(Vector3)`|Converts a Vector3 to a string|

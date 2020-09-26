@@ -1,8 +1,7 @@
 ### Description
 Contains the result of a raycast query
 
-- C++ related class: `RaycastHit`
-- Lua usertype name: `RaycastHit`
+- C++ related class: [`OvPhysics::Entities::RaycastHit`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvPhysics/include/OvPhysics/Entities/RaycastHit.h)
 
 ### Variables
 |Name|Type|Description|

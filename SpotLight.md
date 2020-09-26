@@ -1,9 +1,8 @@
 ### Description
 A light that is localized, has attenuation and has a direction
 
-- Inherits from: `CLight`
-- C++ related class: `CSpotLight`
-- Lua usertype name: `SpotLight`
+- C++ related class: [`OvCore::ECS::Components::CSpotLight`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CSpotLight.h)
+- Inherits from lua usertype: [`Light`](Light)
 
 ### Variables
 _This usertype has no variables_

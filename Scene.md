@@ -1,8 +1,7 @@
 ### Description
 Set of actors
 
-- C++ related class: `Scene`
-- Lua usertype name: `Scene`
+- C++ related class: [`OvCore::SceneSystem::Scene`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/SceneSystem/Scene.h)
 
 ### Variables
 _This usertype has no variables_

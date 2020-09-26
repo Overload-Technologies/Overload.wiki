@@ -1,9 +1,8 @@
 ### Description
 A light that is localized and has attenuation
 
-- Inherits from: `CLight`
-- C++ related class: `CPointLight`
-- Lua usertype name: `PointLight`
+- C++ related class: [`OvCore::ECS::Components::CPointLight`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CPointLight.h)
+- Inherits from lua usertype: [`Light`](Light)
 
 ### Variables
 _This usertype has no variables_

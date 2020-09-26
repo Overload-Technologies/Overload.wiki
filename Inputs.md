@@ -1,6 +1,12 @@
 ### Description
 Some global inputs functions
 
+### Variables
+_This usertype has no variables_
+
+### Constructors
+_This usertype has no constructors_
+
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
@@ -10,6 +16,9 @@ Some global inputs functions
 |GetMouseButtonDown|`MouseButton`:&nbsp;mouseButton<br>|`boolean`|Returns true if the mouse button has been pressed during the current frame|
 |GetMouseButtonUp|`MouseButton`:&nbsp;mouseButton<br>|`boolean`|Returns true if the mouse button has been released during the current frame|
 |GetMouseButton|`MouseButton`:&nbsp;mouseButton<br>|`boolean`|Returns true if the mouse button is currently down|
-|GetMousePos|<div align="center">-</div>|`Vector2`|Returns the current position of the mouse cursor|
-|LockMouse|<div align="center">-</div>|<div align="center">-</div>|Locks and hides the mouse cursor|
-|UnlockMouse|<div align="center">-</div>|<div align="center">-</div>|Unlocks and shows the mouse cursor|
+|GetMousePos||`Vector2`|Returns the current position of the mouse cursor|
+|LockMouse|||Locks and hides the mouse cursor|
+|UnlockMouse|||Unlocks and shows the mouse cursor|
+
+### Operators
+_This usertype has no operators_

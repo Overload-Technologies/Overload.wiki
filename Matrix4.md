@@ -31,6 +31,8 @@ _This usertype has no variables_
 |RotateOnAxisZ|`Matrix4`:&nbsp;instance<br>`number`:&nbsp;zAngle<br>|`Matrix4`|Returns a matrix rotated around the given Z axis angle|
 |RotationYXZ|`number`:&nbsp;angle<br>|`Matrix4`|Returns a rotation matrix constructed using the given axis angle (Applied to all angles in YXZ order)|
 |RotateYXZ|`Matrix4`:&nbsp;instance<br>`number`:&nbsp;angle<br>|`Matrix4`|Returns a rotation matrix rotated using the given axis angle (Applied to all angles in YXZ order)|
+|Rotation|`Quaternion`:&nbsp;rotation<br>|`Matrix4`|Returns a rotation matrix created from the given quaternion|
+|Rotate|`Matrix4`:&nbsp;instance<br>`Quaternion`:&nbsp;rotation<br>|`Matrix4`|Returns a matrix rotated using the given quaternion|
 |Scaling|`Vector3`:&nbsp;scale<br>|`Matrix4`|Returns a scaling matrix from the given scale|
 |Scale|`Matrix4`:&nbsp;instance<br>`Vector3`:&nbsp;scale<br>|`Matrix4`|Returns a scaled matrix using the given scale|
 |GetRow|`Matrix4`:&nbsp;instance<br>`number`:&nbsp;row<br>|`Vector4`|Returns the given row|

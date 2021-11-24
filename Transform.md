@@ -21,9 +21,12 @@ _This usertype has no variables_
 |SetLocalPosition|`Transform`:&nbsp;instance<br>`Vector3`:&nbsp;position<br>||Sets the position of the transform in the local space|
 |SetLocalRotation|`Transform`:&nbsp;instance<br>`Quaternion`:&nbsp;rotation<br>||Sets the rotation of the transform in the local space|
 |SetLocalScale|`Transform`:&nbsp;instance<br>`Vector3`:&nbsp;scale<br>||Sets the scale of the transform in the local space|
-|GetPosition|`Transform`:&nbsp;instance<br>||Alias for GetWorldPosition|
-|GetRotation|`Transform`:&nbsp;instance<br>||Alias for GetWorldRotation|
-|GetScale|`Transform`:&nbsp;instance<br>||Alias for GetWorldScale|
+|SetWorldPosition|`Transform`:&nbsp;instance<br>`Vector3`:&nbsp;position<br>||Sets the position of the transform in world space|
+|SetWorldRotation|`Transform`:&nbsp;instance<br>`Quaternion`:&nbsp;rotation<br>||Sets the rotation of the transform in world space|
+|SetWorldScale|`Transform`:&nbsp;instance<br>`Vector3`:&nbsp;scale<br>||Sets the scale of the transform in world space|
+|GetPosition|`Transform`:&nbsp;instance<br>|`Vector3`|Alias for GetWorldPosition|
+|GetRotation|`Transform`:&nbsp;instance<br>|`Quaternion`|Alias for GetWorldRotation|
+|GetScale|`Transform`:&nbsp;instance<br>|`Vector3`|Alias for GetWorldScale|
 |GetLocalPosition|`Transform`:&nbsp;instance<br>|`Vector3`|Returns the position in local space|
 |GetLocalRotation|`Transform`:&nbsp;instance<br>|`Quaternion`|Returns the rotation in local space|
 |GetLocalScale|`Transform`:&nbsp;instance<br>|`Vector3`|Returns the scale in local space|

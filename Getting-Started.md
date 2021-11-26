@@ -5,7 +5,7 @@ In this page, we will see how to get Overload, create a new project, and create 
 - [1. Glossary](#1-Glossary)
 - [2. Getting Overload](#2-Getting-Overload)
     - [2.1. From Sources](#21-From-Sources)
-    - [2.2. From Release](#21-From-Release)
+    - [2.2. From a Release Build](#22-From-a-Release-Build)
 - [3. Project Hub](#3-Project-Hub)
 - [4. Editor Layout](#4-Editor-Layout)
     - [4.1. Scene View](#41-Scene-View)

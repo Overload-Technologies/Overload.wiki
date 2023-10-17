@@ -22,6 +22,7 @@ _This usertype has no constructors_
 |GetParent|`Actor`:&nbsp;instance<br>|`Actor`|Returns the parent (or nil) of this actor|
 |SetParent|`Actor`:&nbsp;instance<br>`Actor`:&nbsp;newParent<br>||Defines a new parent to this actor|
 |DetachFromParent|`Actor`:&nbsp;instance<br>||Detaches the actor from its parent|
+|IsDescendantOf|`Actor`:&nbsp;instance<br>`Actor`:&nbsp;otherActor<br>|`bolean`|Returns true if the otherActor is the topmost parent of the instance in the hierarchy
 |Destroy|`Actor`:&nbsp;instance<br>||Removes the actor from the scene|
 |IsSelfActive|`Actor`:&nbsp;instance<br>|`boolean`|Returns true if the actor is active, ignoring his parent (if any) active state|
 |IsActive|`Actor`:&nbsp;instance<br>|`boolean`|Returns true if the actor is active|

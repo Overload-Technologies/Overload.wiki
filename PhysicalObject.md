@@ -40,6 +40,7 @@ _This usertype has no variables_
 |ClearForces|`PhysicalObject`:&nbsp;instance<br>||Clear forces|
 |SetCollisionDetectionMode|`PhysicalObject`:&nbsp;instance<br>`CollisionDetectionMode`:&nbsp;mode<br>||Defines a new collision detection mode for the physical object|
 |GetCollisionMode|`PhysicalObject`:&nbsp;instance<br>|`CollisionDetectionMode`|Returns the collision detection mode of the physical object|
+|IsKinematic|`PhysicalObject`:&nbsp;instance<br>|`boolean`|Returns true if the physical object is kinematic|
 |SetKinematic|`PhysicalObject`:&nbsp;instance<br>`boolean`:&nbsp;kinematic<br>||Defines if the physical object should be kinematic or not|
 
 ### Operators

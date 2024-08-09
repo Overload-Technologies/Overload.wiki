@@ -89,11 +89,13 @@ void main()
 }
 ```
 
+Here's the corrected version:
+
 # 3. Visual Studio Code Syntax Highlighting
-In order to add syntax highlighting to `.ovfx` and `.ovfxh` files to Visual Studio Code:
-1. Open the Command Palette (CTRL + Shift + P)
-2. Search and select "Preferences: Open User Settings (JSON)"
-3. Edit or create a `files.associations` entry somewhere in the settings file:
+To add syntax highlighting for `.ovfx` and `.ovfxh` files in Visual Studio Code:
+1. Open the Command Palette (CTRL + Shift + P).
+2. Search for and select "Preferences: Open User Settings (JSON)".
+3. Edit or create a `files.associations` entry in the settings file:
 ```json
 "files.associations": {
     "*.ovfx": "glsl",

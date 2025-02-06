@@ -74,26 +74,26 @@ The Scene View can be considered as the main view of Overload editor. It will gi
 You can freely move in this view using these controls:
 | Action | Input |
 | ------ | ----- |
-| Rotate the camera | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> |
-| Zoom in/out | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Wheel.png" width="50"> |
-| Move camera Forward | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_W.png" width="50"> |
-| Move camera Backward | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_S.png" width="50"> |
-| Move camera Left | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_A.png" width="50"> |
-| Move camera Right | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_D.png" width="50"> |
-| Move camera Up | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_E.png" width="50"> |
-| Move camera Down | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Right.png" width="50"> **+** <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Q.png" width="50"> |
-| Orbit around selection | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Alt.png" width="50"> + <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Mouse_Middle.png" width="50">
-| Move to selection | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_F.png" width="50"> |
-| Move to selection (From Top) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Arrow_Up.png" width="50"> |
-| Move to selection (From Bottom) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Arrow_Down.png" width="50"> |
-| Move to selection (From Left) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Arrow_Left.png" width="50"> |
-| Move to selection (From Right) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Arrow_Right.png" width="50"> |
-| Move to selection (From Front) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Page_Up.png" width="50"> |
-| Move to selection (From Back) | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Page_Down.png" width="50"> |
-| Delete selection | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_Del.png" width="50"> |
-| Switch to translation gizmo | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_W.png" width="50"> |
-| Switch to rotation gizmo | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_E.png" width="50"> |
-| Switch to scaling Gizmo | <img src="http://adrien-givry.com/controls/Keyboard%20&%20Mouse/Light/Keyboard_White_R.png" width="50"> |
+| Rotate the camera | Right Mouse Button |
+| Zoom in/out | Mouse Wheel |
+| Move camera Forward | Right Mouse Button **+** W |
+| Move camera Backward | Right Mouse Button **+** S |
+| Move camera Left | Right Mouse Button **+** A |
+| Move camera Right | Right Mouse Button **+** D |
+| Move camera Up | Right Mouse Button **+** E |
+| Move camera Down | Right Mouse Button **+** Q |
+| Orbit around selection | ALT + Middle Mouse Button |
+| Move to selection | F |
+| Move to selection (From Top) | Up Arrow |
+| Move to selection (From Bottom) | Down Arrow |
+| Move to selection (From Left) | Left Arrow |
+| Move to selection (From Right) | Right Arrow |
+| Move to selection (From Front) | Page Up |
+| Move to selection (From Back) | Page Down |
+| Delete selection | Del |
+| Switch to translation gizmo | W |
+| Switch to rotation gizmo | E |
+| Switch to scaling Gizmo | R |
 
 ### 4.2. Game View
 The Game View, like the Scene View, reflects what is happening in your scene, but only from a fixed camera, which correspond to your game main camera. The editor will automatically focus the Game View when playing the scene

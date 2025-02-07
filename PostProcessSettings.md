@@ -2,6 +2,11 @@
 Base effect settings structure
 
 - C++ related class: [`OvCore::Rendering::PostProcess::EffectSettings`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/Rendering/PostProcess/AEffect.h)
+- Inherited by lua usertypes:
+    - [`BloomSettings`](BloomSettings)
+    - [`AutoExposureSettings`](AutoExposureSettings)
+    - [`TonemappingSettings`](TonemappingSettings)
+    - [`FXAASettings`](FXAASettings)
 
 ### Variables
 |Name|Type|Description|

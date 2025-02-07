@@ -4,7 +4,7 @@
 * [Getting Started](Getting-Started)
 * [Building Your Game](Building-your-game)
 * [Custom Shaders](Custom-Shaders)
-* [Basics](Basics)
+* [Custom Scripts](Custom-Scripts)
 ### [<img src="https://img.icons8.com/fluent/48/000000/code.png" width=16/> Scripting API](Scripting-API)
 * [Built-in components](Scripting-API#Built-in-components)
 * [Mathematical objects](Scripting-API#Mathemical-objects)

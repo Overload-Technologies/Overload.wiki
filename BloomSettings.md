@@ -1,5 +1,5 @@
 ### Description
-Base effect settings structure
+Contains all the settings for the bloom effect.
 
 - C++ related class: [`OvCore::Rendering::PostProcess::EffectSettings`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/Rendering/PostProcess/AEffect.h)
 - Inherits from lua usertype: [`PostProcessSettings`](PostProcessSettings)

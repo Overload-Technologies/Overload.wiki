@@ -36,6 +36,10 @@ Other usertypes related to the entity, physics, scene systems, and post-processi
 * [Scene](Scene)
 * [RaycastHit](RaycastHit)
 * [PostProcessSettings](PostProcessSettings)
+* [BloomSettings](BloomSettings)
+* [AutoExposureSettings](AutoExposureSettings)
+* [TonemappingSettings](TonemappingSettings)
+* [FXAASettings](FXAASettings)
 
 ### Global functions
 Functions that can be called from anywhere. Debugging tools, input system, physics, resource loading...
@@ -53,3 +57,4 @@ Enumerations that you can use in your scripts
 * [FrustumBehaviour](FrustumBehaviour)
 * [ProjectionMode](ProjectionMode)
 * [CollisionDetectionMode](CollisionDetectionMode)
+* [TonemappingMode](TonemappingMode)

@@ -6,7 +6,7 @@ Base effect settings structure
 ### Variables
 |Name|Type|Description|
 |-|-|-|
-|Enabled|`boolean`|Defines if this effect is enabled|
+|enabled|`boolean`|Defines if this effect is enabled|
 
 ### Constructors
 _This usertype has no constructors_

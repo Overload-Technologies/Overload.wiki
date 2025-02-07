@@ -1,5 +1,5 @@
 ### Description
-Base effect settings structure
+Contains all the settings for the tone mapping effect.
 
 - C++ related class: [`OvCore::Rendering::PostProcess::TonemappingSettings`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/Rendering/PostProcess/TonemappingEffect.h)
 - Inherits from lua usertype: [`PostProcessSettings`](PostProcessSettings)

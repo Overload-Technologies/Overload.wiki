@@ -35,6 +35,7 @@ Other usertypes related to the entity, physics and scene systems
 * [Actor](Actor)
 * [Scene](Scene)
 * [RaycastHit](RaycastHit)
+* [PostProcessSettings](PostProcessSettings)
 
 ### Global functions
 Functions that can be called from anywhere. Debugging tools, input system, physics, resource loading...

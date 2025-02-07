@@ -1,0 +1,17 @@
+### Description
+Base effect settings structure
+
+- C++ related class: [`OvCore::Rendering::PostProcess::FXAASettings`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/Rendering/PostProcess/FXAAEffect.h)
+- Inherits from lua usertype: [`PostProcessSettings`](PostProcessSettings)
+
+### Variables
+_This usertype has no variables_
+
+### Constructors
+_This usertype has no constructors_
+
+### Functions
+_This usertype has no functions_
+
+### Operators
+_This usertype has no operators_

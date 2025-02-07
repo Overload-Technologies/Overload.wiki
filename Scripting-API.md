@@ -20,6 +20,7 @@ Find information about Overload engine built-in components
 * [PhysicalCapsule](PhysicalCapsule)
 * [AudioListener](AudioListener)
 * [AudioSource](AudioSource)
+* [PostProcessStack](PostProcessStack)
 
 ### Mathemical objects
 Mathematical usertypes for your scripts

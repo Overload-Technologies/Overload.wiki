@@ -2,7 +2,7 @@
 Contains all the settings for the auto-exposure effect.
 
 - C++ related class: [`OvCore::Rendering::PostProcess::AutoExposureSettings`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/Rendering/PostProcess/AutoExposureEffect.h)
-- Inherits from lua usertype: [`PostProcessSettings`](PostProcessSettings)
+- Inherits from lua usertype: [`EffectSettings`](EffectSettings)
 
 ### Variables
 |Name|Type|Description|

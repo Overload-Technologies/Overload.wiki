@@ -1,7 +1,7 @@
 ### Description
 Tonemapping modes
 
-- C++ related class: [`OvCore::Rendering::PostProcess`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/PostProcess/TonemappingEffect.h)
+- C++ related class: [`OvCore::Rendering::PostProcess`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/Rendering/PostProcess/TonemappingEffect.h)
 
 ### Variables
 |Name|Type|Description|

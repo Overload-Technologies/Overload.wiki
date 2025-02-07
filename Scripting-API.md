@@ -31,7 +31,7 @@ Mathematical usertypes for your scripts
 * [Quaternion](Quaternion)
 
 ### Other usertypes
-Other usertypes related to the entity, physics and scene systems
+Other usertypes related to the entity, physics, scene systems, and post-processing effects
 * [Actor](Actor)
 * [Scene](Scene)
 * [RaycastHit](RaycastHit)

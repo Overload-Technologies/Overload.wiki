@@ -37,7 +37,7 @@ Other usertypes related to the entity, physics, scene systems
 * [Scene](Scene)
 * [RaycastHit](RaycastHit)
 
-### Post-Processing data structures
+### Post-Processing
 * [EffectSettings](EffectSettings)
 * [BloomSettings](BloomSettings)
 * [AutoExposureSettings](AutoExposureSettings)

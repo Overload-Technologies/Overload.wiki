@@ -22,7 +22,7 @@ Find information about Overload engine built-in components
 * [AudioSource](AudioSource)
 * [PostProcessStack](PostProcessStack)
 
-### Mathemical objects
+### Mathematical objects
 Mathematical usertypes for your scripts
 * [Vector2](Vector2)
 * [Vector3](Vector3)
@@ -31,12 +31,14 @@ Mathematical usertypes for your scripts
 * [Matrix4](Matrix4)
 * [Quaternion](Quaternion)
 
-### Other usertypes
-Other usertypes related to the entity, physics, scene systems, and post-processing effects
+### Miscellaneous usertypes
+Other usertypes related to the entity, physics, scene systems
 * [Actor](Actor)
 * [Scene](Scene)
 * [RaycastHit](RaycastHit)
-* [PostProcessSettings](PostProcessSettings)
+
+### Post-Processing data structures
+* [EffectSettings](EffectSettings)
 * [BloomSettings](BloomSettings)
 * [AutoExposureSettings](AutoExposureSettings)
 * [TonemappingSettings](TonemappingSettings)

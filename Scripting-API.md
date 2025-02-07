@@ -1,5 +1,5 @@
 ### Basics
-Want to write your first script? Get started with [Overload Scripting Basics](Basics)!
+Want to write your first script? Learn how to write your first [custom script](Custom-Scripts)!
 
 ### Built-in components
 Find information about Overload engine built-in components

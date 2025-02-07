@@ -22,8 +22,8 @@ Find information about Overload engine built-in components
 * [AudioSource](AudioSource)
 * [PostProcessStack](PostProcessStack)
 
-### Mathematic
-Mathematical usertypes for your scripts
+### Math
+Math-related usertypes
 * [Vector2](Vector2)
 * [Vector3](Vector3)
 * [Vector4](Vector4)
@@ -32,7 +32,7 @@ Mathematical usertypes for your scripts
 * [Quaternion](Quaternion)
 
 ### Scene System
-Usertypes related to the scene system
+Usertypes related to the scene-system
 * [Actor](Actor)
 * [Scene](Scene)
 
@@ -40,6 +40,7 @@ Usertypes related to the scene system
 * [RaycastHit](RaycastHit)
 
 ### Post-Processing
+Userypes related to post-processing effects
 * [EffectSettings](EffectSettings)
 * [BloomSettings](BloomSettings)
 * [AutoExposureSettings](AutoExposureSettings)

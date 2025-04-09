@@ -12,9 +12,9 @@ _This usertype has no constructors_
 |-|-|-|-|
 |ZoneBegin|||Starts a profiling zone|
 |ZoneBeginN|`string`:&nbsp;name<br>||Starts a profiling zone with a custom name|
-|ZoneText|`string`:&nbsp;text<br>||Set a text for the current zone|
+|ZoneText|`string`:&nbsp;text<br>||Sets a text for the current zone|
 |Message|`string`:&nbsp;text<br>||Sends a message|
-|ZoneName|`string`:&nbsp;text<br>||To set a zone name on a per-call basis|
+|ZoneName|`string`:&nbsp;text<br>||Sets a zone name on a per-call basis|
 |ZoneEnd|||Ends the current profiling zone|
 
 ### Operators

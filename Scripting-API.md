@@ -48,8 +48,9 @@ Userypes related to post-processing effects
 * [FXAASettings](FXAASettings)
 
 ### Global functions
-Functions that can be called from anywhere. Debugging tools, input system, physics, resource loading...
+Functions that can be called from anywhere. Debugging tools, profiling, input system, physics, resource loading...
 * [Debug](Debug)
+* [tracy](tracy)
 * [Inputs](Inputs)
 * [Scenes](Scenes)
 * [Physics](Physics)
@@ -64,7 +65,3 @@ Enumerations that you can use in your scripts
 * [ProjectionMode](ProjectionMode)
 * [CollisionDetectionMode](CollisionDetectionMode)
 * [TonemappingMode](TonemappingMode)
-
-### Profiling
-Tools to profile your lua scripts
-* [tracy](tracy)

@@ -1,7 +1,26 @@
 ### Description
 Lua script profiling using Tracy.
 
-Example usage:
+### Variables
+_This usertype has no variables_
+
+### Constructors
+_This usertype has no constructors_
+
+### Functions
+|Name|Input|Output|Description|
+|-|-|-|-|
+|ZoneBegin|||Starts a profiling zone|
+|ZoneBeginN|`string`:&nbsp;name<br>||Starts a profiling zone with a custom name|
+|ZoneText|`string`:&nbsp;text<br>||Set a text for the current zone|
+|Message|`string`:&nbsp;text<br>||Sends a message|
+|ZoneName|`string`:&nbsp;text<br>||To set a zone name on a per-call basis|
+|ZoneEnd|||Ends the current profiling zone|
+
+### Operators
+_This usertype has no operators_
+
+### Example
 ```lua
 local Test =
 {
@@ -24,17 +43,3 @@ end
 
 return Test
 ```
-
-### Variables
-_This usertype has no variables_
-
-### Constructors
-_This usertype has no constructors_
-
-### Functions
-|Name|Input|Output|Description|
-|-|-|-|-|
-|Raycast|`Vector3`:&nbsp;origin<br>`Vector3`:&nbsp;direction<br>`number`:&nbsp;distance<br>|`RaycastHit`|Casts a ray against all Physical Object in the Scene and returns information on what was hit|
-
-### Operators
-_This usertype has no operators_

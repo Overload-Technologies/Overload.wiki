@@ -22,12 +22,7 @@ _This usertype has no operators_
 
 ### Example
 ```lua
-local Test =
-{
-}
-
-function Test:OnStart()
-end
+local Test = {}
 
 function Test:OnUpdate(deltaTime)
     tracy.ZoneBegin()

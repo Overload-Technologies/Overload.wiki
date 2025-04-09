@@ -65,6 +65,6 @@ Enumerations that you can use in your scripts
 * [CollisionDetectionMode](CollisionDetectionMode)
 * [TonemappingMode](TonemappingMode)
 
-## Profiling
+### Profiling
 Tools to profile your lua scripts
 * [tracy](tracy)

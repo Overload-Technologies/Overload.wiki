@@ -1,6 +1,30 @@
 ### Description
 Lua script profiling using Tracy.
 
+Example usage:
+```lua
+local Test =
+{
+}
+
+function Test:OnStart()
+end
+
+function Test:OnUpdate(deltaTime)
+    tracy.ZoneBegin()
+
+    for i = 1, 1000000 do
+        local a = math.random(1, 100)
+        local b = math.random(1, 100)
+        local c = a + b
+    end
+
+    tracy.ZoneEnd()
+end
+
+return Test
+```
+
 ### Variables
 _This usertype has no variables_
 

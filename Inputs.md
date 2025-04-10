@@ -17,6 +17,7 @@ _This usertype has no constructors_
 |GetMouseButtonUp|`MouseButton`:&nbsp;mouseButton<br>|`boolean`|Returns true if the mouse button has been released during the current frame|
 |GetMouseButton|`MouseButton`:&nbsp;mouseButton<br>|`boolean`|Returns true if the mouse button is currently down|
 |GetMousePos||`Vector2`|Returns the current position of the mouse cursor|
+|GetMouseScroll||`Vector2`|Returns the current scroll value|
 |LockMouse|||Locks and hides the mouse cursor|
 |UnlockMouse|||Unlocks and shows the mouse cursor|
 

@@ -161,6 +161,29 @@ The following built-in features can be used to override Overload's default rende
 | `OUTLINE_PASS` | **(Editor Only)** Override the outline rendering (stencil + forward pass). Particularly useful when your vertex shader modifies vertex positions, ensuring the outline matches the transformed geometry. | `vec4 _OutlineColor` |
 | `PICKING_PASS` | **(Editor Only)** Override the picking pass implementation. Important when using vertex transformations, allowing objects to be selected at their visible location rather than their original position. | `vec4 _PickingColor` |
 
+When a feature provides an input, you can retrieve the value by declaring the input in your shader code, e.g.:
+```glsl
+#feature SHADOW_PASS
+
+#shader vertex
+
+// ...
+
+#ifdef SHADOW_PASS
+uniform mat4 _LightSpaceMatrix;
+#endif
+
+// ...
+
+void main()
+{
+    gl_Position = _LightSpaceMatrix * ubo_Model * vec4(geo_Pos, 1.0);
+}
+
+// Rest of the code...
+```
+**⚠️ Not declaring a required input might result in error if the render pass tries to send the input value to the underlying shader program, so make sure you declare the inputs required by the pass you are overriding!**
+
 # 4. Visual Studio Code Syntax Highlighting
 To add syntax highlighting for `.ovfx` and `.ovfxh` files in Visual Studio Code:
 1. Open the Command Palette (CTRL + Shift + P).

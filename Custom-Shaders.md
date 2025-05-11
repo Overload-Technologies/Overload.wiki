@@ -1,7 +1,7 @@
 # 1. Overload GLSL Flavor
 Overload utilizes a custom GLSL flavor as its shading language, which includes the following features:
 - `#include` statements
-- Fragment and vertex section specification
+- Fragment and vertex section specification using `#shader vertex` and `#shader fragment`
 
 ## 1.1. File Extensions
 Overload shaders can have the following file extensions:
@@ -89,9 +89,79 @@ void main()
 }
 ```
 
-Here's the corrected version:
+# 3. Shader Features (Variant System)
 
-# 3. Visual Studio Code Syntax Highlighting
+Shader features allow you to create compile-time branching in your shaders, generating different variants of the same shader based on feature combinations. This approach is more efficient than runtime branching for certain operations.
+
+## 3.1. Declaring Shader Features
+
+To declare a shader feature, use the `#feature` directive. It's recommended to place these declarations at the top of your shader file (`.ovfx`) for better readability and organization.
+
+```glsl
+#feature MY_COOL_FEATURE
+#feature SHADOW_PASS
+#feature FOO
+
+#shader vertex
+// Vertex shader code goes here...
+
+#shader fragment
+// Fragment shader code goes here...
+```
+
+> **Note:** All features must be declared, whether you're creating a new feature or overriding a built-in one.
+
+## 3.2. Understanding Shader Variants
+
+Each feature added to your shader doubles the number of variants generated. The relationship between feature count and variant count is exponential:
+
+| Feature Count | Variant Count |
+|---------------|---------------|
+| 0             | 1             |
+| 1             | 2             |
+| 2             | 4             |
+| 3             | 8             |
+| 4             | 16            |
+
+**Performance Considerations:**
+- Lower feature count = Faster compilation time
+- Using runtime branches instead of features may impact runtime performance
+- Consider carefully whether a branch should be a feature or a runtime condition
+
+## 3.3. Using Features in Shader Code
+
+You can utilize features in your code with standard GLSL preprocessor directives:
+- `#ifdef` - Check if feature is enabled
+- `#ifndef` - Check if feature is disabled
+- `#if`, `#else`, `#elif` - Conditional branching
+- `#endif` - End conditional block
+
+Example:
+```glsl
+#shader fragment
+void main()
+{
+#ifdef SHADOW_PASS
+    // This code only compiles in the shadow pass variant
+    gl_FragColor = calculateShadowValue();
+#else
+    // This code compiles in non-shadow variants
+    gl_FragColor = calculateStandardShading();
+#endif
+}
+```
+
+## 3.4. Built-in Features
+
+The following built-in features can be used to override Overload's default rendering behavior:
+
+| Feature Name | Description | Required Inputs |
+|--------------|-------------|----------------|
+| `SHADOW_PASS` | Override the default shadow pass implementation. Useful for creating "holes" in shadows based on (for instance) the alpha of a texture, by discarding fragments below a certain threshold (e.g. window). This allows light to pass through semi-transparent surfaces. | `mat4 _LightSpaceMatrix` |
+| `OUTLINE_PASS` | **(Editor Only)** Override the outline rendering (stencil + forward pass). Particularly useful when your vertex shader modifies vertex positions, ensuring the outline matches the transformed geometry. | `vec4 _OutlineColor` |
+| `PICKING_PASS` | **(Editor Only)** Override the picking pass implementation. Important when using vertex transformations, allowing objects to be selected at their visible location rather than their original position. | `vec4 _PickingColor` (derived from actor ID) |
+
+# 4. Visual Studio Code Syntax Highlighting
 To add syntax highlighting for `.ovfx` and `.ovfxh` files in Visual Studio Code:
 1. Open the Command Palette (CTRL + Shift + P).
 2. Search for and select "Preferences: Open User Settings (JSON)".

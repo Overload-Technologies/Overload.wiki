@@ -159,7 +159,7 @@ The following built-in features can be used to override Overload's default rende
 |--------------|-------------|----------------|
 | `SHADOW_PASS` | Override the default shadow pass implementation. Useful for creating "holes" in shadows based on (for instance) the alpha of a texture, by discarding fragments below a certain threshold (e.g. window). This allows light to pass through semi-transparent surfaces. | `mat4 _LightSpaceMatrix` |
 | `OUTLINE_PASS` | **(Editor Only)** Override the outline rendering (stencil + forward pass). Particularly useful when your vertex shader modifies vertex positions, ensuring the outline matches the transformed geometry. | `vec4 _OutlineColor` |
-| `PICKING_PASS` | **(Editor Only)** Override the picking pass implementation. Important when using vertex transformations, allowing objects to be selected at their visible location rather than their original position. | `vec4 _PickingColor` (derived from actor ID) |
+| `PICKING_PASS` | **(Editor Only)** Override the picking pass implementation. Important when using vertex transformations, allowing objects to be selected at their visible location rather than their original position. | `vec4 _PickingColor` |
 
 # 4. Visual Studio Code Syntax Highlighting
 To add syntax highlighting for `.ovfx` and `.ovfxh` files in Visual Studio Code:

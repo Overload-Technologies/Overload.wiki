@@ -89,17 +89,17 @@ void main()
 }
 ```
 
-# 3. Shader Features (Variant System)
+# 3. Shader Passes & Features (Variant System)
 
-Shader features allow you to create compile-time branching in your shaders, generating different variants of the same shader based on feature combinations. This approach is more efficient than runtime branching for certain operations.
+Shader passes & features allow you to create compile-time branching in your shaders, generating different variants of the same shader based on the pass and feature combinations. This approach is more efficient than runtime branching for certain operations.
 
-## 3.1. Declaring Shader Features
+## 3.1. Declaring Shader Passes & Features
 
-To declare a shader feature, use the `#feature` directive. It's recommended to place these declarations at the top of your shader file (`.ovfx`) for better readability and organization.
+To declare a shader pass, use the `#pass` directive, and for features, use the `#feature` directive. It's recommended to place these declarations at the top of your shader file (`.ovfx`) for better readability and organization.
 
 ```glsl
+#pass SHADOW_PASS
 #feature MY_COOL_FEATURE
-#feature SHADOW_PASS
 #feature FOO
 
 #shader vertex
@@ -108,8 +108,6 @@ To declare a shader feature, use the `#feature` directive. It's recommended to p
 #shader fragment
 // Fragment shader code goes here...
 ```
-
-> **Note:** All features must be declared, whether you're creating a new feature or overriding a built-in one.
 
 ## 3.2. Understanding Shader Variants
 
@@ -123,18 +121,31 @@ Each feature added to your shader doubles the number of variants generated. The 
 | 3             | 8             |
 | 4             | 16            |
 
+Passes, on another hand, are exclusive, meaning that only one pass can be selected at a time, so their impact on variant count is linear:
+
+| Feature Count | Pass Count | Variant Count |
+|---------------|------------|---------------|
+| 4             | 1          | 16            |
+| 4             | 2          | 32            |
+| 4             | 3          | 48            |
+| 4             | 4          | 64            |
+
+A shader with no `#pass PASS_NAME` directive will always have one pass (default).
+
 **Performance Considerations:**
 - Lower feature count = Faster compilation time
 - Using runtime branches instead of features may impact runtime performance
 - Consider carefully whether a branch should be a feature or a runtime condition
 
-## 3.3. Using Features in Shader Code
+## 3.3. Using Passes & Features in Shader Code
 
-You can utilize features in your code with standard GLSL preprocessor directives:
-- `#ifdef` - Check if feature is enabled
-- `#ifndef` - Check if feature is disabled
+You can utilize passes & features in your code with standard GLSL preprocessor directives:
+- `#ifdef` - Check if pass/feature is enabled
+- `#ifndef` - Check if pass/feature is disabled
 - `#if`, `#else`, `#elif` - Conditional branching
 - `#endif` - End conditional block
+
+> Note: Branching for passes and features is strictly similar!
 
 Example:
 ```glsl
@@ -142,18 +153,18 @@ Example:
 void main()
 {
 #ifdef SHADOW_PASS
-    // This code only compiles in the shadow pass variant
+    // This code only compiles for the shadow pass
     gl_FragColor = calculateShadowValue();
 #else
-    // This code compiles in non-shadow variants
+    // This code compiles for any other pass
     gl_FragColor = calculateStandardShading();
 #endif
 }
 ```
 
-## 3.4. Built-in Features
+## 3.4. Built-in Passes
 
-The following built-in features can be used to override Overload's default rendering behavior:
+The following built-in passes can be used to override Overload's default rendering behavior:
 
 | Feature Name | Description | Required Inputs |
 |--------------|-------------|----------------|
@@ -161,9 +172,9 @@ The following built-in features can be used to override Overload's default rende
 | `OUTLINE_PASS` | **(Editor Only)** Override the outline rendering (stencil + forward pass). Particularly useful when your vertex shader modifies vertex positions, ensuring the outline matches the transformed geometry. | `vec4 _OutlineColor` |
 | `PICKING_PASS` | **(Editor Only)** Override the picking pass implementation. Important when using vertex transformations, allowing objects to be selected at their visible location rather than their original position. | `vec4 _PickingColor` |
 
-When a feature provides an input, you can retrieve the value by declaring the input in your shader code, e.g.:
+When a pass provides an input, you can retrieve the value by declaring the input in your shader code, e.g.:
 ```glsl
-#feature SHADOW_PASS
+#pass SHADOW_PASS
 
 #shader vertex
 

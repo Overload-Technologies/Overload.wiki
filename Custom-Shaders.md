@@ -1,6 +1,8 @@
 # 1. Overload GLSL Flavor
 Overload utilizes a custom GLSL flavor as its shading language, which includes the following features:
 - `#include` statements
+- `#pass` declaration
+- `#feature` declaration
 - Fragment and vertex section specification using `#shader vertex` and `#shader fragment`
 
 ## 1.1. File Extensions

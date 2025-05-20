@@ -168,7 +168,7 @@ void main()
 
 The following built-in passes can be used to override Overload's default rendering behavior:
 
-| Feature Name | Description | Required Inputs |
+| Pass Name | Description | Required Inputs |
 |--------------|-------------|----------------|
 | `SHADOW_PASS` | Override the default shadow pass implementation. Useful for creating "holes" in shadows based on (for instance) the alpha of a texture, by discarding fragments below a certain threshold (e.g. window). This allows light to pass through semi-transparent surfaces. | `mat4 _LightSpaceMatrix` |
 | `OUTLINE_PASS` | **(Editor Only)** Override the outline rendering (stencil + forward pass). Particularly useful when your vertex shader modifies vertex positions, ensuring the outline matches the transformed geometry. | `vec4 _OutlineColor` |

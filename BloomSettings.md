@@ -7,9 +7,6 @@ Contains all the settings for the bloom effect.
 ### Variables
 |Name|Type|Description|
 |-|-|-|
-|Threshold|`number`||
-|KernelSize|`number`||
-|Radius|`number`||
 |Intensity|`number`||
 |Passes|`number`||
 

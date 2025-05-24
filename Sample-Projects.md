@@ -8,7 +8,7 @@ A comprehensive demonstration project that showcases Overload Engine's core feat
 
 ### Project files
 - [For Overload latest](https://github.com/Overload-Technologies/Overload-Showroom)
-- [For Overload v1.5](https://github.com/Overload-Technologies/Overload-Showroom/tag/made-for-overload-v1.5) (coming soon)
+- [For Overload v1.5](https://github.com/Overload-Technologies/Overload-Showroom/tree/made-for-overload-v1.5) (coming soon)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Overload-Showroom/tree/made-for-overload-v1.4)
 - [All Tags](https://github.com/Overload-Technologies/Overload-Showroom/tags)
 

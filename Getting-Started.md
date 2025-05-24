@@ -47,8 +47,8 @@ Here are some terms that you'll encounter while using or reading about Overload.
 
 # 2. Getting Overload
 ### 2.1. From Sources
-Compiling Overload sources requires using Visual Studio 2019.
-You'll need to clone the repository and open the .sln file located in `Sources\Overload\Overload.sln`. Building the sources should be pretty fast forward, make sure you do not re-target the project to another MSVC version. Try to stick with the v142 platform toolset. Build all projects and if not already, define `OvEditor` as your startup project.
+Compiling Overload sources works best with Visual Studio 2022.
+You can find instructions on how to compile it yourself here: https://github.com/Overload-Technologies/Overload?tab=readme-ov-file#building-overload-from-sources.
 
 ### 2.2. From a Release build
 You can download a release by checking the [releases list](https://github.com/adriengivry/Overload/releases).

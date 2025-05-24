@@ -6,13 +6,13 @@ Overload includes several sample projects designed to help you explore the engin
 
 A comprehensive demonstration project that showcases Overload Engine's core features and capabilities.
 
-### Project files
+### Project files (recommended)
 - [For Overload latest](https://github.com/Overload-Technologies/Overload-Showroom)
 - [For Overload v1.5](https://github.com/Overload-Technologies/Overload-Showroom/tree/made-for-overload-v1.5) (coming soon)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Overload-Showroom/tree/made-for-overload-v1.4)
 - [All Tags](https://github.com/Overload-Technologies/Overload-Showroom/tags)
 
-### Playable builds
+### Playable builds (less frequently updated)
 - [Latest](https://github.com/Overload-Technologies/Overload-Showroom/releases)
 
 ## [🚀 Cargo](https://github.com/Overload-Technologies/Cargo-Demo)
@@ -21,13 +21,13 @@ A comprehensive demonstration project that showcases Overload Engine's core feat
 
 A short puzzle demo game that demonstrates gameplay mechanics built using Overload.
 
-### Project files
+### Project files (recommended)
 - [For Overload latest](https://github.com/Overload-Technologies/Cargo-Demo)
 - [For Overload v1.5](https://github.com/Overload-Technologies/Cargo-Demo/tree/made-for-overload-v1.5) (coming soon)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Cargo-Demo/tree/made-for-overload-v1.4)
 - [All Tags](https://github.com/Overload-Technologies/Cargo-Demo/tags)
 
-### Playable builds
+### Playable builds (less frequently updated)
 - [Latest](https://github.com/Overload-Technologies/Cargo-Demo/releases)
 
 ## Using Sample Projects

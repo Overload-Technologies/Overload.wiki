@@ -4,17 +4,9 @@ Overload includes several sample projects designed to help you explore the engin
 
 ### [🎭 Showroom](https://github.com/Overload-Technologies/Overload-Showroom)
 A comprehensive demonstration project that showcases Overload Engine's core features and capabilities.
-**Sources:**
-- Overload 1.4: Coming soon
-**Builds:**
-- [latest](https://github.com/Overload-Technologies/Overload-Showroom/releases)
 
 ### [🚀 Cargo](https://github.com/Overload-Technologies/Cargo-Demo)
 A short puzzle demo game that demonstrates game development workflows and mechanics using Overload.
-**Sources:**
-- Overload 1.4: Coming soon
-**Builds:**
-- [latest](https://github.com/Overload-Technologies/Cargo-Demo/releases)
 
 ## Using Sample Projects
 
@@ -39,11 +31,3 @@ Tags mark major version upgrades, but projects may receive updates between versi
 3. This represents the latest update compatible with your version
 
 **Example:** For the latest Overload v1.4 compatible version, find the `made-for-overload-v1.5` tag and use the previous commit.
-
-## Getting Started
-
-1. Check your Overload version
-2. Navigate to the desired sample project repository
-3. Use Git tags to find the appropriate version
-4. Clone or download the compatible version
-5. Follow the project's README for setup instructions

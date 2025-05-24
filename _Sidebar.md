@@ -11,6 +11,9 @@
 * [Other usertypes](Scripting-API#Other-usertypes)
 * [Global functions](Scripting-API#Global-functions)
 * [Enumerations](Scripting-API#Enumerations)
+### [<img src="https://img.icons8.com/fluent/48/000000/package.png" width=16/> Sample Projects](Sample-Projects)
+* [Showroom](https://github.com/Overload-Technologies/Overload-Showroom)
+* [Cargo](https://github.com/Overload-Technologies/Cargo-Demo)
 
 <!-- Example of collapsible menu
 

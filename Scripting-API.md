@@ -65,3 +65,6 @@ Enumerations that you can use in your scripts
 * [ProjectionMode](ProjectionMode)
 * [CollisionDetectionMode](CollisionDetectionMode)
 * [TonemappingMode](TonemappingMode)
+* [ReflectionProbeRefreshMode](ReflectionProbeRefreshMode)
+* [ReflectionProbeCaptureSpeed](ReflectionProbeCaptureSpeed)
+* [ReflectionProbeInfluencePolicy](ReflectionProbeInfluencePolicy)

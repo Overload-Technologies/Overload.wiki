@@ -17,16 +17,16 @@ _This usertype has no constructors_
 |GetRefreshMode|`ReflectionProbe`: instance|`ReflectionProbeRefreshMode`|Returns the refresh mode of the reflection probe|
 |SetCaptureSpeed|`ReflectionProbe`: instance<br>`ReflectionProbeCaptureSpeed`: speed||Determines how many faces the reflection probe should capture per frame|
 |GetCaptureSpeed|`ReflectionProbe`: instance|`ReflectionProbeCaptureSpeed`|Returns the capture speed (number of faces captured per frame)|
+|SetCubemapResolution|`ReflectionProbe`: instance<br>`uint32`: resolution||Sets the cubemap resolution (must be a power of 2)|
+|GetCubemapResolution|`ReflectionProbe`: instance|`uint32`|Returns the cubemap resolution|
+|SetCapturePosition|`ReflectionProbe`: instance<br>`FVector3`: position||Sets the position offset for the capture of the reflection probe|
+|GetCapturePosition|`ReflectionProbe`: instance|`FVector3`|Returns the position offset for the capture of the reflection probe|
 |SetInfluencePolicy|`ReflectionProbe`: instance<br>`ReflectionProbeInfluencePolicy`: policy||Determines the influence policy of the reflection probe|
 |GetInfluencePolicy|`ReflectionProbe`: instance|`ReflectionProbeInfluencePolicy`|Returns the influence policy of the reflection probe|
 |SetInfluenceSize|`ReflectionProbe`: instance<br>`FVector3`: size||Sets the size of the influence volume of the reflection probe|
 |GetInfluenceSize|`ReflectionProbe`: instance|`FVector3`|Returns the size of the reflection probe volume|
-|SetInfluenceOffset|`ReflectionProbe`: instance<br>`FVector3`: offset||Sets the position offset of the influence volume of the reflection probe, based on the actor position|
-|GetInfluenceOffset|`ReflectionProbe`: instance|`FVector3`|Returns the position offset of the reflection probe volume|
 |SetBoxProjection|`ReflectionProbe`: instance<br>`bool`: enabled||Sets if the reflection probe should use box projection|
 |IsBoxProjectionEnabled|`ReflectionProbe`: instance|`bool`|Returns if the reflection probe uses box projection|
-|SetCubemapResolution|`ReflectionProbe`: instance<br>`uint32`: resolution||Sets the cubemap resolution (must be a power of 2)|
-|GetCubemapResolution|`ReflectionProbe`: instance|`uint32`|Returns the cubemap resolution|
 |RequestCapture|`ReflectionProbe`: instance<br>`bool`: forceImmediate = false||Requests the cubemap to be updated|
 |GetCubemap|`ReflectionProbe`: instance|`Texture`|Returns the last complete cubemap captured by the reflection probe|
 

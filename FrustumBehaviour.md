@@ -7,9 +7,8 @@ Defines how the model renderer bounding sphere should be interpreted
 |Name|Type|Description|
 |-|-|-|
 |DISABLED|`number`||
-|CULL_MODEL|`number`||
-|CULL_MESHES|`number`||
-|CULL_CUSTOM|`number`||
+|MESH_BOUNDS|`number`||
+|CUSTOM_BOUNDS|`number`||
 
 ### Constructors
 _This usertype has no constructors_

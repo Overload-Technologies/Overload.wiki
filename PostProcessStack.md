@@ -1,5 +1,5 @@
 ### Description
-Represents an audio source. Its position in the world is important if the spatial sound settings is on
+Component that holds settings values for each post-processing effect.
 
 - C++ related class: [`OvCore::ECS::Components::CPostProcessStack`](https://github.com/adriengivry/Overload/blob/develop/Sources/Overload/OvCore/include/OvCore/ECS/Components/CPostProcessStack.h)
 - Inherits from lua usertype: [`Component`](Component)

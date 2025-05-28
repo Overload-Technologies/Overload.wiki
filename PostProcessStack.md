@@ -22,7 +22,7 @@ _This usertype has no variables_
 |SetTonemappingSettings|`PostProcessStack`:&nbsp;instance<br>[`TonemappingSettings`](TonemappingSettings):&nbsp;settings|||
 |SetBloomSettings|`PostProcessStack`:&nbsp;instance<br>[`BloomSettings`](BloomSettings):&nbsp;settings|||
 |SetAutoExposureSettings|`PostProcessStack`:&nbsp;instance<br>[`AutoExposureSettings`](AutoExposureSettings):&nbsp;settings|||
-|SetFXAASettings|`AudioSource`:&nbsp;instance<br>[`FXAASettings`](FXAASettings):&nbsp;settings|||
+|SetFXAASettings|`PostProcessStack`:&nbsp;instance<br>[`FXAASettings`](FXAASettings):&nbsp;settings|||
 
 
 ### Operators

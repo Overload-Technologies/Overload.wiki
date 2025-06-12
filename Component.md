@@ -10,6 +10,7 @@ A component is a set of data and behaviours (Entity-Component without systems) t
   - [`Light`](Light)
   - [`PhysicalObject`](PhysicalObject)
   - [`AudioListener`](AudioListener)
+  - [`AudioSource`](AudioSource)
   - [`PostProcessStack`](PostProcessStack)
   - [`ReflectionProbe`](ReflectionProbe)
 

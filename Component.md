@@ -11,6 +11,7 @@ A component is a set of data and behaviours (Entity-Component without systems) t
   - [`PhysicalObject`](PhysicalObject)
   - [`AudioListener`](AudioListener)
   - [`PostProcessStack`](PostProcessStack)
+  - ['ReflectionProbe'](ReflectionProbe)
 
 ### Variables
 _This usertype has no variables_

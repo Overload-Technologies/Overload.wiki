@@ -8,6 +8,7 @@ A comprehensive demonstration project that showcases Overload Engine's core feat
 
 ### Project files (recommended)
 - [For Overload latest](https://github.com/Overload-Technologies/Showroom)
+- [For Overload v1.6](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.6)
 - [For Overload v1.5](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.5)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.4)
 - [All Tags](https://github.com/Overload-Technologies/Showroom/tags)
@@ -23,6 +24,7 @@ A short puzzle demo game that demonstrates gameplay mechanics built using Overlo
 
 ### Project files (recommended)
 - [For Overload latest](https://github.com/Overload-Technologies/Cargo)
+- [For Overload v1.6](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.6)
 - [For Overload v1.5](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.5)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.4)
 - [All Tags](https://github.com/Overload-Technologies/Cargo/tags)
@@ -42,7 +44,7 @@ Each sample project uses a structured tagging system to track version compatibil
 
 **Tag Format:** `made-for-overload-v{version}`
 
-**Example:** For Overload v1.5, look for the `made-for-overload-v1.5` tag.
+**Example:** For Overload v1.6, look for the `made-for-overload-v1.6` tag.
 
 ### Getting the Latest Updates
 

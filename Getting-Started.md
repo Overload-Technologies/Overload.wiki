@@ -48,10 +48,10 @@ Here are some terms that you'll encounter while using or reading about Overload.
 # 2. Getting Overload
 ### 2.1. From Sources
 Compiling Overload sources works best with Visual Studio 2022.
-You can find instructions on how to compile it yourself here: https://github.com/Overload-Technologies/Overload?tab=readme-ov-file#building-overload-from-sources.
+You can find instructions on how to compile it yourself [here](https://github.com/Overload-Technologies/Overload/tree/experimental/linux_support?tab=readme-ov-file#building-from-sources).
 
 ### 2.2. From a Release build
-You can download a release by checking the [releases list](https://github.com/adriengivry/Overload/releases).
+You can download a pre-built release build [here](https://github.com/Overload-Technologies/Overload/releases).
 
 # 3. Project Hub
 The first window you'll see when launching Overload is the Project Hub. Basically, the Project Hub is a place where you can create new projects or open a new project. Projects that has already been opened will get displayed in a list.

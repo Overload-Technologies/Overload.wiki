@@ -82,7 +82,7 @@ You can freely move in this view using these controls:
 | Move camera Right | Right Mouse Button **+** D |
 | Move camera Up | Right Mouse Button **+** E |
 | Move camera Down | Right Mouse Button **+** Q |
-| Orbit around selection | ALT + Middle Mouse Button |
+| Orbit around selection | ALT (or CTRL) + Middle Mouse Button |
 | Move to selection | F |
 | Move to selection (From Top) | Up Arrow |
 | Move to selection (From Bottom) | Down Arrow |

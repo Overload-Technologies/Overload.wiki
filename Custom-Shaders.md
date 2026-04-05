@@ -3,6 +3,7 @@ Overload utilizes a custom GLSL flavor as its shading language, which includes t
 - `#include` statements
 - `#pass` declaration
 - `#feature` declaration
+- `#engine_feature` declaration
 - Fragment and vertex section specification using `#shader vertex` and `#shader fragment`
 
 ## 1.1. File Extensions
@@ -196,6 +197,9 @@ void main()
 // Rest of the code...
 ```
 **⚠️ Not declaring a required input might result in error if the render pass tries to send the input value to the underlying shader program, so make sure you declare the inputs required by the pass you are overriding!**
+
+## 3.5. Engine Features
+Some feature are declared as `#engine_feature`, which means that they won't be exposed to the user in the material editor, and should be controlled by the engine.
 
 # 4. Visual Studio Code Syntax Highlighting
 To add syntax highlighting for `.ovfx` and `.ovfxh` files in Visual Studio Code:

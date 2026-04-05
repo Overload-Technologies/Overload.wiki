@@ -8,6 +8,8 @@ A comprehensive demonstration project that showcases Overload Engine's core feat
 
 ### Project files (recommended)
 - [For Overload latest](https://github.com/Overload-Technologies/Showroom)
+- [For Overload v1.8](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.8)
+- [For Overload v1.7](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.7)
 - [For Overload v1.6](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.6)
 - [For Overload v1.5](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.5)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Showroom/tree/made-for-overload-v1.4)
@@ -24,6 +26,8 @@ A short puzzle demo game that demonstrates gameplay mechanics built using Overlo
 
 ### Project files (recommended)
 - [For Overload latest](https://github.com/Overload-Technologies/Cargo)
+- [For Overload v1.8](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.8)
+- [For Overload v1.7](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.7)
 - [For Overload v1.6](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.6)
 - [For Overload v1.5](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.5)
 - [For Overload v1.4](https://github.com/Overload-Technologies/Cargo/tree/made-for-overload-v1.4)

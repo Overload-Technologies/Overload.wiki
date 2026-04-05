@@ -13,6 +13,7 @@ A component is a set of data and behaviours (Entity-Component without systems) t
   - [`AudioSource`](AudioSource)
   - [`PostProcessStack`](PostProcessStack)
   - [`ReflectionProbe`](ReflectionProbe)
+  - [`SkinnedMeshRenderer`](SkinnedMeshRenderer)
 
 ### Variables
 _This usertype has no variables_

@@ -13,8 +13,8 @@ _This usertype has no constructors_
 ### Functions
 |Name|Input|Output|Description|
 |-|-|-|-|
-|Play|`SkinnedMeshRenderer`: instance<br>||Starts/resumes animation playback|
-|Pause|`SkinnedMeshRenderer`: instance<br>||Pauses animation playback|
+|Play|`SkinnedMeshRenderer`:&nbsp;instance<br>||Starts/resumes animation playback|
+|Pause|`SkinnedMeshRenderer`:&nbsp;instance<br>||Pauses animation playback|
 |Stop|`SkinnedMeshRenderer`: instance<br>||Stops playback and resets time to start|
 |IsPlaying|`SkinnedMeshRenderer`: instance<br>|`boolean`|Returns whether playback is active|
 |SetLooping|`SkinnedMeshRenderer`: instance<br>`boolean`:&nbsp;looping<br>||Sets looping mode|

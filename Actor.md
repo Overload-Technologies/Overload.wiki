@@ -45,7 +45,7 @@ _This usertype has no constructors_
 |GetAudioListener|`Actor`:&nbsp;instance<br>|`AudioListener`|Returns the AudioListener attached to this actor (If any)|
 |GetPostProcessStack|`Actor`:&nbsp;instance<br>|`PostProcessStack`|Returns the PostProcessStack attached to this actor (If any)|
 |GetReflectionProbe|`Actor`:&nbsp;instance<br>|`ReflectionProbe`|Returns the ReflectionProbe attached to this actor (If any)|
-|GetSkinnedMeshRenderer|`N/A`&nbsp;<br>|`SkinnedMeshRenderer`|Returns the SkinnedMeshRenderer attached to this actor (if any, otherwise `nil`)|
+|GetSkinnedMeshRenderer|`Actor`:&nbsp;instance<br>|`SkinnedMeshRenderer`|Returns the SkinnedMeshRenderer attached to this actor (if any)|
 |GetBehaviour|`Actor`:&nbsp;instance<br>`string`:&nbsp;behaviour<br>|`Usertype`|Returns the Behaviour of the given type attached to this actor (If any)|
 |AddTransform|`Actor`:&nbsp;instance<br>|`Transform`|Adds a Transform component to the actor and returns it|
 |AddModelRenderer|`Actor`:&nbsp;instance<br>|`ModelRenderer`|Adds a ModelRenderer component to the actor and returns it|

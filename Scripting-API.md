@@ -22,6 +22,7 @@ Find information about Overload engine built-in components
 * [AudioSource](AudioSource)
 * [PostProcessStack](PostProcessStack)
 * [ReflectionProbe](ReflectionProbe)
+* [SkinnedMeshRenderer](SkinnedMeshRenderer)
 
 ### Math
 Math-related usertypes

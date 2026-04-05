@@ -45,6 +45,7 @@ _This usertype has no constructors_
 |GetAudioListener|`Actor`:&nbsp;instance<br>|`AudioListener`|Returns the AudioListener attached to this actor (If any)|
 |GetPostProcessStack|`Actor`:&nbsp;instance<br>|`PostProcessStack`|Returns the PostProcessStack attached to this actor (If any)|
 |GetReflectionProbe|`Actor`:&nbsp;instance<br>|`ReflectionProbe`|Returns the ReflectionProbe attached to this actor (If any)|
+|GetSkinnedMeshRenderer|`N/A`&nbsp;<br>|`SkinnedMeshRenderer`|Returns the SkinnedMeshRenderer attached to this actor (if any, otherwise `nil`)|
 |GetBehaviour|`Actor`:&nbsp;instance<br>`string`:&nbsp;behaviour<br>|`Usertype`|Returns the Behaviour of the given type attached to this actor (If any)|
 |AddTransform|`Actor`:&nbsp;instance<br>|`Transform`|Adds a Transform component to the actor and returns it|
 |AddModelRenderer|`Actor`:&nbsp;instance<br>|`ModelRenderer`|Adds a ModelRenderer component to the actor and returns it|
@@ -62,6 +63,7 @@ _This usertype has no constructors_
 |AddAudioListener|`Actor`:&nbsp;instance<br>|`AudioListener`|Adds an AudioListener component to the actor and returns it|
 |AddPostProcessStack|`Actor`:&nbsp;instance<br>|`PostProcessStack`|Adds a PostProcessStack component to the actor and returns it|
 |AddReflectionProbe|`Actor`:&nbsp;instance<br>|`ReflectionProbe`|Adds an ReflectionProbe component to the actor and returns it|
+|AddSkinnedMeshRenderer|`N/A`&nbsp;<br>|`SkinnedMeshRenderer`|Adds a SkinnedMeshRenderer component to the actor and returns it|
 |AddBehaviour|`Actor`:&nbsp;instance<br>|`Usertype`|Adds a behaviour of given type to the actor and returns it|
 |RemoveModelRenderer|`Actor`:&nbsp;instance<br>|`boolean`|Removes the ModelRenderer component from the actor (Returns true of success)|
 |RemovePhysicalBox|`Actor`:&nbsp;instance<br>|`boolean`|Removes the PhysicalBox component from the actor (Returns true of success)|
@@ -78,6 +80,7 @@ _This usertype has no constructors_
 |RemoveAudioListener|`Actor`:&nbsp;instance<br>|`boolean`|Removes the AudioListener component from the actor (Returns true of success)|
 |RemovePostProcessStack|`Actor`:&nbsp;instance<br>|`PostProcessStack`|Removes the PostProcessStack component from the actor (Returns true of success)|
 |RemoveReflectionProbe|`Actor`:&nbsp;instance<br>|`ReflectionProbe`|Removes the ReflectionProbe component from the actor (Returns true of success)|
+|RemoveSkinnedMeshRenderer|`N/A`&nbsp;<br>|`boolean`|Removes the SkinnedMeshRenderer component from the actor (returns `true` on success)|
 |RemoveBehaviour|`Actor`:&nbsp;instance<br>`string`:&nbsp;behaviour<br>|`boolean`|Removes the behaviour of given type (Returns true on success)|
 
 ### Operators

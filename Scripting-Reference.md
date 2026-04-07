@@ -6,3 +6,6 @@ The scripting reference is now fully integrated into Overload's repository. You 
 📦️ Older versions of Overload (1.0 to 1.8) should refer to the following (now deprecated) wiki pages:
 - [Scripting API](Scripting-API)
 - [Custom Shaders](Custom-Shaders)
+
+> [!NOTE]
+> Unsure how to create a script? Read this [awesome tutorial](Custom-Scripts) to get started!

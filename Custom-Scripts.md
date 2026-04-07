@@ -28,7 +28,7 @@ In order to create gameplay interactions in your scripts, you'll need to impleme
 
 ### Example
 ```lua
--- Holds data that are shared between functions of this usertype
+---@class MoveUpDown : Behaviour
 local MoveUpDown =
 {
     elapsed = 0

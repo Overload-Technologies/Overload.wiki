@@ -54,3 +54,6 @@ end
 -- Returns the usertype so the engine has a reference to it
 return MoveUpDown
 ```
+
+> [!NOTE]
+> Ready to write some Lua code? Check out the [scripting reference](Scripting-Reference)!

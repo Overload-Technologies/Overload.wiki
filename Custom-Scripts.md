@@ -5,7 +5,6 @@ In order to create a script, right click onto the `Scripts` folder in the Asset 
 
 ![image](https://user-images.githubusercontent.com/33324216/84583873-09594380-adcc-11ea-9bb5-d84db9af5204.png)
 
-
 ### Implementing your own behaviour
 In order to create gameplay interactions in your scripts, you'll need to implement some of these functions:
 

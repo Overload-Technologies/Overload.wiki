@@ -9,3 +9,6 @@ The scripting reference is now fully integrated into Overload's repository. You 
 📦️ Older versions of Overload (1.0 to 1.8) should refer to the following (now deprecated) wiki pages:
 - [Scripting API](Scripting-API)
 - [Custom Shaders](Custom-Shaders)
+
+> [!TIP]
+> Want to code faster? Overload fully support [Lua Language Server](https://luals.github.io/) to auto-complete and help you navigate in complex projects!

@@ -1,6 +1,7 @@
 ### [<img src="https://img.icons8.com/fluent/48/000000/book.png" width=16/> Tutorials](Tutorials)
 * [Getting Started](Getting-Started)
 * [Building Your Game](Building-your-game)
+* [Custom Shaders](Custom-Shaders)
 ### [<img src="https://img.icons8.com/fluent/48/000000/package.png" width=16/> Sample Projects](Sample-Projects)
 * [Showroom](https://github.com/Overload-Technologies/Overload/wiki/Sample-Projects#-showroom)
 * [Cargo](https://github.com/Overload-Technologies/Overload/wiki/Sample-Projects#-cargo)

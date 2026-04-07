@@ -2,6 +2,7 @@
 * [Getting Started](Getting-Started)
 * [Building Your Game](Building-your-game)
 * [Custom Shaders](Custom-Shaders)
+* [Custom Scripts](Custom-Scripts)
 ### [<img src="https://img.icons8.com/fluent/48/000000/package.png" width=16/> Sample Projects](Sample-Projects)
 * [Showroom](https://github.com/Overload-Technologies/Overload/wiki/Sample-Projects#-showroom)
 * [Cargo](https://github.com/Overload-Technologies/Overload/wiki/Sample-Projects#-cargo)

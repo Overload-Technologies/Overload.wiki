@@ -1,9 +1,10 @@
 ### Creating a script
 Every scripts in Overload are behaviours, meaning that when creating a script, your custom usertype will get interpreted by the engine as a behaviour that can be attached to any Actor.
 
-In order to create a script, right click onto the `Scripts` folder in the Asset Browser window, click onto "New script...", enter a name and click enter.
+In order to create a script, right-click on the `Assets` folder in the Asset Browser window, click "Create...", then "Script", enter a name, and press Enter.
 
-![image](https://user-images.githubusercontent.com/33324216/84583873-09594380-adcc-11ea-9bb5-d84db9af5204.png)
+> [!NOTE]
+> With older versions of Overload (1.8 and older), scripts have to go under the `Scripts` folder in the Asset Browser window!
 
 ### Implementing your own behaviour
 In order to create gameplay interactions in your scripts, you'll need to implement some of these functions:

@@ -10,7 +10,7 @@ The first step to build your game is to create a scene. If you haven't followed 
 
 For next steps, we will use the scene created in the [Getting Started](https://github.com/adriengivry/Overload/wiki/Getting-Started) guide.
 
-# 2. Setuping your project
+# 2. Setting up your project
 Before trying to build your project, you should configure it to your needs. For this, let's open the `Project Settings` window. 
 
 ![image](https://user-images.githubusercontent.com/33324216/84598984-a9e74c00-ae3c-11ea-9f08-ac61dd4191ed.png)
